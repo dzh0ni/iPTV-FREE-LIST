@@ -311,23 +311,8 @@ https://stream.enlineatv.net/hls/retrotv/index.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/bdXY34n.png" group-title="Retro Toons",TV Retro Palmares
 https://183.giatvcdn.com/ssh101/ssh101/tvretropalmares/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://imgur.com/AMOcgQg.jpg" group-title="Retro Toons",Los Pitufos TV
-https://imps-smrfs.otteravision.com/imps/smrfs/smrfs.m3u8
-
 #EXTINF:-1 tvg-logo="https://i.imgur.com/5OYccJH.png" group-title="Retro Toons",Gogoplay TV
 https://183.giatvcdn.com/giatv/giatv-NEOGOGOPLAY/NEOGOGOPLAY/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://gia.tv/streams/pptv/210703.jpg" group-title="Retro Toons",X Men - 24/7
-https://183.giatvcdn.com/giatvplayout7/giatv-210703/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://gia.tv/streams/pptv/210702.jpg?1758864551" group-title="Retro Toons",El Hombre Araña - 24/7
-https://183.giatvcdn.com/giatvplayout7/giatv-210702/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://gia.tv/streams/pptv/210858.png?1795043759" group-title="Retro Toons",Cuentos de la Cripta 24/7
-https://183.giatvcdn.com/giatvplayout7/giatv-210858/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://www.chiletvapp.com/panel/uploads/tv_6a8277aeb3765.jpg" group-title="Retro Toons",El Chavo Animado 24/7
-https://hls.chiletvapp.com/elchavo/stream.m3u8
 
 #EXTINF:-1 tvg-logo="https://image.winudf.com/v2/image1/Y29tLnByb2RzaXMucGFudGFsbGFjbGFzaWNhX3NjcmVlbl8wXzE2NzE4MjM4NzRfMDgy/screen-0.jpg?fakeurl=1&type=.jpg" group-title="Retro Toons",Pantalla Clásica
 https://183.giatvcdn.com/ssh101/ssh101/pantallaclasics/playlist.m3u8
@@ -419,6 +404,21 @@ https://vtm2.msinteractiva.com/lamil35/lamil35/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/b22f37_7e1ad23da568470192dd27b54b845681%7Emv2.jpg" group-title="Retro Toons",Zyoon TV
 https://183.giatvcdn.com/giatv/giatv-ZYOONTV/ZYOONTV/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://gia.tv/streams/pptv/210703.jpg" group-title="Retro Toons",X Men - 24/7
+https://183.giatvcdn.com/giatvplayout7/giatv-210703/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://gia.tv/streams/pptv/210702.jpg?1758864551" group-title="Retro Toons",El Hombre Araña - 24/7
+https://183.giatvcdn.com/giatvplayout7/giatv-210702/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://gia.tv/streams/pptv/210858.png?1795043759" group-title="Retro Toons",Cuentos de la Cripta 24/7
+https://183.giatvcdn.com/giatvplayout7/giatv-210858/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.chiletvapp.com/panel/uploads/tv_6a8277aeb3765.jpg" group-title="Retro Toons",El Chavo Animado 24/7
+https://hls.chiletvapp.com/elchavo/stream.m3u8
+
+#EXTINF:-1 tvg-logo="https://imgur.com/AMOcgQg.jpg" group-title="Retro Toons",Los Pitufos TV 24/7
+https://imps-smrfs.otteravision.com/imps/smrfs/smrfs.m3u8
 
 # ============ Anime ============
 
