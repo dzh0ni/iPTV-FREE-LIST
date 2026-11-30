@@ -242,10 +242,10 @@ https://183.giatvcdn.com/giatvplayout7/giatv-211388/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/lX64Y6G.png" group-title="Retro Toons",Jetix Latino
 https://183.giatvcdn.com/giatv/giatv-MYJETIXRETRO/MYJETIXRETRO/chunks.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/RUuoMlL.png" group-title="Retro Toons",Canal LMS
+#EXTINF:-1 tvg-logo="https://i.imgur.com/RUuoMlL.png" group-title="Retro Toons",Canal LMS HD
 https://183.giatvcdn.com/ssh101/ssh101/canallms/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/RUuoMlL.png" group-title="Retro Toons",Canal LMS SD
+#EXTINF:-1 tvg-logo="https://i.imgur.com/RUuoMlL.png" group-title="Retro Toons",Canal LMS SD op2
 https://183.giatvcdn.com/ssh101/ssh101/canalvariado4/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/chkybmzX/Janimotion.png" group-title="Retro Toons",Janimotion
@@ -253,7 +253,7 @@ https://janimotion.com/hls/janimotion/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://xtrematv.com/wp-content/uploads/2023/05/LOGO-2023-XT-chico.png" group-title="Retro Toons",Xtrema TV Cartoons
 https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8
-#https://stmv3.voxtvhd.com.br/xtremaretrocartoons/xtremaretrocartoons/playlist.m3u8
+# https://stmv3.voxtvhd.com.br/xtremaretrocartoons/xtremaretrocartoons/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgur.com/W6Zt5mM.png" group-title="Retro Toons",Fox Kids BZ
 https://stmv2.srvif.com/emlsilva/emlsilva/playlist.m3u8
@@ -305,14 +305,14 @@ https://cloudvideo.servers10.com:8081/8020/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/oaa8yMT.png" group-title="Retro Toons",AnimeStation 1
 https://183.giatvcdn.com/ssh101/ssh101/livestreamingtv/playlist.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.imgur.com/5OYccJH.png" group-title="Retro Toons",Gogoplay TV
+https://183.giatvcdn.com/giatv/giatv-NEOGOGOPLAY/NEOGOGOPLAY/playlist.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.imgur.com/9crh886.png" group-title="Retro Toons",Retro Tv
 https://stream.enlineatv.net/hls/retrotv/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgur.com/bdXY34n.png" group-title="Retro Toons",TV Retro Palmares
 https://183.giatvcdn.com/ssh101/ssh101/tvretropalmares/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/5OYccJH.png" group-title="Retro Toons",Gogoplay TV
-https://183.giatvcdn.com/giatv/giatv-NEOGOGOPLAY/NEOGOGOPLAY/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgur.com/KFEXk4c.png" group-title="Retro Toons",Sumaq TV
 https://183.giatvcdn.com/ssh101/ssh101/makins/playlist.m3u8
