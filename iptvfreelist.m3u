@@ -16,14 +16,14 @@
 # ============================================================
 # 01. 🇨🇱 IPTV Free List (Categoria Principal)
 # 02. 📼 Retro Toons (Categoria para la Comunidad)
-# 03. 📺 Anime
-# 04. ⚽ Canales de Deportes
-# 05. 📻 Radios Chilenas
-# 06. 📺 Radios Chilenas con Video
-# 07. 📻 Radios Internacionales
-# 08. 📺 Radios Internacionales con Video
-# 09. 🎵 Canales de Musica
-# 10. 🎶 Videos de Musica
+# 03. 📻 Radios Chilenas
+# 04. 📺 Radios Chilenas con Video
+# 05. 📻 Radios Internacionales
+# 06. 📺 Radios Internacionales con Video
+# 07. 🎵 Canales de Musica
+# 08. 🎶 Videos de Musica
+# 09. 📺 Anime (Locomotion TV y Anime XTV)
+# 10. ⚽ Canales de Deportes
 # 11. 🌎 Canales de Costa Rica
 # 12. 🇲🇽 Canales Mexicanos
 # 13. 🇵🇪 Canales Peruanos
@@ -420,50 +420,6 @@ https://hls.chiletvapp.com/elchavo/stream.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/AMOcgQg.jpg" group-title="Retro Toons",Los Pitufos TV 24/7
 https://imps-smrfs.otteravision.com/imps/smrfs/smrfs.m3u8
 
-# ============ Anime ============
-
-# 📺 Locomotion Lista
-# 📜 LISTA M3U (IPTV) http://locomotiontv.com/envivo/xtv/m3u
-# 📅 GUÍA XMLTV (EPG): http://epg.locomotiontv.com/guia.xml
-
-#EXTINF:-1 tvg-name="Locomotion" tvg-id="Locomotion" tvg-logo="http://locomotiontv.com/locomotion/logo.png" group-title="Anime",Locomotion (Principal)
-http://51.222.85.85:81/hls/loco/index.m3u8
-
-#EXTINF:-1 tvg-name="Locomotion" tvg-id="Locomotion" tvg-logo="http://locomotiontv.com/locomotion/logo.png" group-title="Anime",Locomotion (High Quality)
-http://146.19.49.197:81/live/loco_hi/index.m3u8
-
-#EXTINF:-1 tvg-name="Locomotion" tvg-id="Locomotion" tvg-logo="http://locomotiontv.com/locomotion/logo.png" group-title="Anime",Locomotion (Low Quality)
-http://146.19.49.197:81/live/loco_low/index.m3u8
-
-#EXTINF:-1 tvg-name="Locomotion" tvg-id="Locomotion" tvg-logo="http://locomotiontv.com/locomotion/logo.png" group-title="Anime",Locomotion (Adaptable)
-http://146.19.49.197:81/live/loco.m3u8
-
-#EXTINF:-1 tvg-name="AnimeZoneTV" tvg-id="AZTV" tvg-logo="http://locomotiontv.com/locomotion/aztv_logo.png" group-title="Anime",AnimeZoneTV
-http://animezonetv.com/hls/stream.m3u8
-
-#EXTINF:-1 tvg-name="Anime XTV" tvg-id="animextv" tvg-logo="http://locomotiontv.com/locomotion/aztv_logo.png" group-title="Anime",Anime XTV (High Server 1)
-http://animezonetv.net:81/live_hls/animetest/index.m3u8
-
-#EXTINF:-1 tvg-name="Anime XTV" tvg-id="animextv" tvg-logo="http://locomotiontv.com/locomotion/aztv_logo.png" group-title="Anime",Anime XTV (High Server 2)
-http://146.19.49.197:81/live/animextv_hi/index.m3u8
-
-# ============ Canales de Deportes ============
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/8cnXJcu.png" group-title="Canales de Deportes", Red Bull TV | FHD
-https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/KO9XhLU.png" group-title="Canales de Deportes", Sporting | HD
-http://unlimited6-cl.dps.live/sportinghd/sportinghd.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://127.0.0.1" group-title="Canales de Deportes",Valparaiso Sporting | CL
-https://unlimited1-cl-isp.dps.live/sportinghd/sportinghd.smil/playlist.m3u8?PlaylistM3UCL
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/OprRgQN.png" group-title="Canales de Deportes",eSports Max TV
-https://iptv-nexus-xtream.bulutworks.workers.dev/play/10275.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/OprRgQN.png" group-title="Canales de Deportes",eSports Max TV (1080p)
-https://cdnlive.klicgo.net/esportsmax/live/playlist_dvr.m3u8
-
 # ============ Radios Chilenas ============
 
 #EXTINF:-1 tvg-logo="" group-title="Radios Chilenas", Radio Nuevo Mundo (88.9 FM Ovalle)
@@ -715,6 +671,50 @@ https://ia601506.us.archive.org/5/items/BonusProject11/Bonus%20Project%2011.mp4
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/4lsDBlE.png" group-title="Video Musica",Bonus Project 14 - Salsa Mix
 https://ia601508.us.archive.org/26/items/BonusProject14/Bonus%20Project%2014.mp4
+
+# ============ Anime ============
+
+# 📺 Locomotion Lista
+# 📜 LISTA M3U (IPTV) http://locomotiontv.com/envivo/xtv/m3u
+# 📅 GUÍA XMLTV (EPG): http://epg.locomotiontv.com/guia.xml
+
+#EXTINF:-1 tvg-name="Locomotion" tvg-id="Locomotion" tvg-logo="http://locomotiontv.com/locomotion/logo.png" group-title="Anime",Locomotion (Principal)
+http://51.222.85.85:81/hls/loco/index.m3u8
+
+#EXTINF:-1 tvg-name="Locomotion" tvg-id="Locomotion" tvg-logo="http://locomotiontv.com/locomotion/logo.png" group-title="Anime",Locomotion (High Quality)
+http://146.19.49.197:81/live/loco_hi/index.m3u8
+
+#EXTINF:-1 tvg-name="Locomotion" tvg-id="Locomotion" tvg-logo="http://locomotiontv.com/locomotion/logo.png" group-title="Anime",Locomotion (Low Quality)
+http://146.19.49.197:81/live/loco_low/index.m3u8
+
+#EXTINF:-1 tvg-name="Locomotion" tvg-id="Locomotion" tvg-logo="http://locomotiontv.com/locomotion/logo.png" group-title="Anime",Locomotion (Adaptable)
+http://146.19.49.197:81/live/loco.m3u8
+
+#EXTINF:-1 tvg-name="AnimeZoneTV" tvg-id="AZTV" tvg-logo="http://locomotiontv.com/locomotion/aztv_logo.png" group-title="Anime",AnimeZoneTV
+http://animezonetv.com/hls/stream.m3u8
+
+#EXTINF:-1 tvg-name="Anime XTV" tvg-id="animextv" tvg-logo="http://locomotiontv.com/locomotion/aztv_logo.png" group-title="Anime",Anime XTV (High Server 1)
+http://animezonetv.net:81/live_hls/animetest/index.m3u8
+
+#EXTINF:-1 tvg-name="Anime XTV" tvg-id="animextv" tvg-logo="http://locomotiontv.com/locomotion/aztv_logo.png" group-title="Anime",Anime XTV (High Server 2)
+http://146.19.49.197:81/live/animextv_hi/index.m3u8
+
+# ============ Canales de Deportes ============
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/8cnXJcu.png" group-title="Canales de Deportes", Red Bull TV | FHD
+https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/KO9XhLU.png" group-title="Canales de Deportes", Sporting | HD
+http://unlimited6-cl.dps.live/sportinghd/sportinghd.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://127.0.0.1" group-title="Canales de Deportes",Valparaiso Sporting | CL
+https://unlimited1-cl-isp.dps.live/sportinghd/sportinghd.smil/playlist.m3u8?PlaylistM3UCL
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/OprRgQN.png" group-title="Canales de Deportes",eSports Max TV
+https://iptv-nexus-xtream.bulutworks.workers.dev/play/10275.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/OprRgQN.png" group-title="Canales de Deportes",eSports Max TV (1080p)
+https://cdnlive.klicgo.net/esportsmax/live/playlist_dvr.m3u8
 
 # ============ Canales de Costa Rica ============
 
