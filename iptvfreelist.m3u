@@ -300,10 +300,10 @@ https://183.giatvcdn.com/giatv/giatv-retromagicochnl/retromagicochnl/playlist.m3
 https://ss2.tvrdomi.com:1936/tigueritostv/tigueritostv/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/52_Dreiko_TV.png" group-title="Retro Toons",Dreiko TV
-https://cloudvideo.servers10.com:8081/8020/tracks-v1a1/mono.m3u8
+https://cloudvideo.servers10.com:8081/8020/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/52_Dreiko_TV.png" group-title="Retro Toons",Dreiko TV op2
-https://cloudvideo.servers10.com:8081/8020/index.m3u8
+https://cloudvideo.servers10.com:8081/8020/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/5OYccJH.png" group-title="Retro Toons",Gogoplay TV
 https://183.giatvcdn.com/giatv/giatv-NEOGOGOPLAY/NEOGOGOPLAY/playlist.m3u8
