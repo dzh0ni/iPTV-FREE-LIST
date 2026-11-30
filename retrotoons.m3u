@@ -36,6 +36,12 @@ https://serenotv.com/canal-locomotion-90.m3u8
 #EXTINF:-1 tvg-logo="https://serenotv.com/wp-content/uploads/2025/06/locomotion-150x150.jpg" group-title="Retro Toons",Locomotion
 https://serenotv.com/canal-locomotion.m3u8
 
+#EXTINF:-1 tvg-logo="http://locomotiontv.com/locomotion/logo.png" group-title="Retro Toons",Locomotion HD
+http://146.19.49.197:81/live/loco_hi/index.m3u8
+
+#EXTINF:-1 tvg-logo="http://locomotiontv.com/locomotion/aztv_logo.png" group-title="Retro Toons",Anime XTV op2
+http://146.19.49.197:81/live/animextv_hi/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/B23R0Tq9/Jetix.jpg" group-title="Retro Toons",Jetix Nuevo Nivel
 https://app.viloud.tv/hls/channel/sep/14f9517f36166600c79487cef1ab4d0b/high.m3u8
 
@@ -181,12 +187,6 @@ https://183.giatvcdn.com/giatvplayout7/giatv-211565/playlist.m3u8
 #https://ssh101.com/
 #EXTINF:-1 tvg-logo="https://ssh101.com/img/dbsuperlat.jpg" group-title="Retro Toons",Dragon Ball Super Latino
 https://183.giatvcdn.com/ssh101/ssh101/dbsuperlat/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="http://locomotiontv.com/locomotion/logo.png" group-title="Retro Toons",Locomotion HD
-http://146.19.49.197:81/live/loco_hi/index.m3u8
-
-#EXTINF:-1 tvg-logo="http://locomotiontv.com/locomotion/aztv_logo.png" group-title="Retro Toons",Anime XTV op2
-http://146.19.49.197:81/live/animextv_hi/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://duckduckgo.com/i/a070cd75afadad24.png" group-title="Retro Toons",TVS
 https://vcp10.myplaytv.com/tvs/tvs/playlist.m3u8
