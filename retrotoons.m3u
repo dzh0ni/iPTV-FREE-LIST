@@ -15,7 +15,6 @@
 # 📑 INDICE DE CATEGORIAS
 # ============================================================
 # 01. 📼 Retro Toons (Categoria para la Comunidad)
-# 02. 🌐 Canales Miscelaneos (No Clasificados)
 # ============================================================
 
 # ============================================================
@@ -130,6 +129,11 @@ https://stream.enlineatv.net/hls/retrotv/index.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/KFEXk4c.png" group-title="Retro Toons",Sumaq TV
 https://183.giatvcdn.com/ssh101/ssh101/makins/playlist.m3u8
 
+#EXTINF:-1 tvg-logo="https://  " group-title="Retro Toons", 
+https://183.giatvcdn.com/giatvplayout7/giatv-211420/playlist.m3u8
+
+https://tvstream.upea.bo/hls/oSs0jSWumTFIIVY97559.m3u8
+
 #https://gia.tv/watchssh101.php?pvod=209474
 #EXTINF:-1 tvg-logo="https://gia.tv/streams/pvod/209474.png?1795047860" group-title="Retro Toons",Teleanimemania España VOD
 https://183.giatvcdn.com/giatvplayout/giatvvod/giatv/movies/pvod/209474/Sherlock_Holmes_1x01_Las_cuatro_firmas___Castellano_y_Galego.mp4/playlist.m3u8
@@ -182,6 +186,12 @@ https://acceso.mediosdecostarica.com:3873/hybrid/play.m3u8
 #EXTINF:-1 tvg-logo="https://image.winudf.com/v2/image1/Y29tLnByb2RzaXMucGFudGFsbGFjbGFzaWNhX3NjcmVlbl8wXzE2NzE4MjM4NzRfMDgy/screen-0.jpg?fakeurl=1&type=.jpg" group-title="Retro Toons",Pantalla Clásica
 https://183.giatvcdn.com/ssh101/ssh101/pantallaclasics/playlist.m3u8
 
+#EXTINF:-1 tvg-logo="https://www.m3u.cl/logo/21_Retro_Music_Television.png" group-title="Retro Toons",Retro Music Television
+http://stream.mediawork.cz/retrotv/smil:retrotv2.smil/playlist.m3u8?PlaylistM3UCL
+
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1765_Retromusica_Television.png" group-title="Retro Toons",Retromusica Television
+https://vdochile.com:3864/stream/play.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.imgur.com/v93TP0W.jpg" group-title="Retro Toons",Retro Plus TV - Musica
 https://srt01.logicahost.com.br/senal1/index.m3u8
 # https://video06.logicahost.com.br/aretroplustv01/aretroplustv01/playlist.m3u8
@@ -197,12 +207,6 @@ https://srt01.logicahost.com.br/senal3/index.m3u8
 # https://video06.logicahost.com.br/aretroplustv03/aretroplustv03/playlist.m3u8
 # https://video06.logicahost.com.br/aretroplustv03/aretroplustv03/main_stream.m3u8
 
-#EXTINF:-1 tvg-logo="https://www.m3u.cl/logo/21_Retro_Music_Television.png" group-title="Retro Toons",Retro Music Television
-http://stream.mediawork.cz/retrotv/smil:retrotv2.smil/playlist.m3u8?PlaylistM3UCL
-
-#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1765_Retromusica_Television.png" group-title="Retro Toons",Retromusica Television
-https://vdochile.com:3864/stream/play.m3u8
-
 #EXTINF:-1 tvg-logo="https://ssh101.com/img/simptestnews.jpg" group-title="Retro Toons",Los Simpsons 24/7
 https://183.giatvcdn.com/ssh101/ssh101/simptestnews/playlist.m3u8
 
@@ -216,37 +220,14 @@ https://183.giatvcdn.com/giatvplayout7/giatv-210703/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://gia.tv/streams/pptv/210702.jpg?1758864551" group-title="Retro Toons",El Hombre Araña - 24/7
 https://183.giatvcdn.com/giatvplayout7/giatv-210702/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://gia.tv/streams/pptv/210858.png?1795043759" group-title="Retro Toons",Cuentos de la Cripta 24/7
-https://183.giatvcdn.com/giatvplayout7/giatv-210858/playlist.m3u8
-
 #EXTINF:-1 tvg-logo="https://www.chiletvapp.com/panel/uploads/tv_6a8277aeb3765.jpg" group-title="Retro Toons",El Chavo Animado 24/7
 https://hls.chiletvapp.com/elchavo/stream.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgur.com/AMOcgQg.jpg" group-title="Retro Toons",Los Pitufos TV 24/7
 https://imps-smrfs.otteravision.com/imps/smrfs/smrfs.m3u8
 
-# ============ Canales Miscelaneos ============
-
-#EXTINF:-1 tvg-logo="http://locomotiontv.com/locomotion/logo.png" group-title="Canales Miscelaneos",Locomotion Principal
-http://51.222.85.85:81/hls/loco/index.m3u8
-
-#EXTINF:-1 tvg-logo="http://locomotiontv.com/locomotion/logo.png" group-title="Canales Miscelaneos",Locomotion HD
-http://146.19.49.197:81/live/loco_hi/index.m3u8
-
-#EXTINF:-1 tvg-logo="http://locomotiontv.com/locomotion/logo.png" group-title="Canales Miscelaneos",Locomotion SD
-http://146.19.49.197:81/live/loco_low/index.m3u8
-
-#EXTINF:-1 tvg-logo="http://locomotiontv.com/locomotion/logo.png" group-title="Canales Miscelaneos",Locomotion (Adaptable)
-http://146.19.49.197:81/live/loco.m3u8
-
-#EXTINF:-1 tvg-logo="http://locomotiontv.com/locomotion/aztv_logo.png" group-title="Canales Miscelaneos",Anime Zone TV
-http://animezonetv.com/hls/stream.m3u8
-
-#EXTINF:-1 tvg-logo="http://locomotiontv.com/locomotion/aztv_logo.png" group-title="Canales Miscelaneos",Anime XTV op1
-http://animezonetv.net:81/live_hls/animetest/index.m3u8
-
-#EXTINF:-1 tvg-logo="http://locomotiontv.com/locomotion/aztv_logo.png" group-title="Canales Miscelaneos",Anime XTV op2
-http://146.19.49.197:81/live/animextv_hi/index.m3u8
+#EXTINF:-1 tvg-logo="https://gia.tv/streams/pptv/210858.png?1795043759" group-title="Retro Toons",Cuentos de la Cripta 24/7
+https://183.giatvcdn.com/giatvplayout7/giatv-210858/playlist.m3u8
 
 # ============================================================
 # 📡 FINAL DE LA PLAYLIST
