@@ -317,7 +317,7 @@ https://cloudvideo.servers10.com:8081/8020/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/5OYccJH.png" group-title="Retro Toons",Gogoplay TV
 https://183.giatvcdn.com/giatv/giatv-NEOGOGOPLAY/NEOGOGOPLAY/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/9crh886.png" group-title="Retro Toons",Retro Tv
+#EXTINF:-1 tvg-logo="https://i.imgur.com/9crh886.png" group-title="Retro Toons",Retro TV Online
 https://stream.enlineatv.net/hls/retrotv/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgur.com/KFEXk4c.png" group-title="Retro Toons",Sumaq TV
@@ -399,7 +399,9 @@ https://srt01.logicahost.com.br/senal3/index.m3u8
 #EXTINF:-1 tvg-logo="https://ssh101.com/img/simptestnews.jpg" group-title="Retro Toons",Los Simpsons 24/7
 https://183.giatvcdn.com/ssh101/ssh101/simptestnews/playlist.m3u8
 
-# https://ssh101.com/
+#EXTINF:-1 tvg-logo="https://gia.tv/streams/logo/209173.jpg?1796085257" group-title="Retro Toons",Dragon Ball 24/7
+https://183.giatvcdn.com/giatv/giatv-dball/dball/chunks.m3u8
+
 #EXTINF:-1 tvg-logo="https://ssh101.com/img/dbsuperlat.jpg" group-title="Retro Toons",Dragon Ball Super Latino 24/7
 https://183.giatvcdn.com/ssh101/ssh101/dbsuperlat/playlist.m3u8
 
@@ -548,7 +550,7 @@ https://w1.mediastreaming.it/deltainternational/livestream/chunklist_w1146403839
 #EXTINF:-1 tvg-logo="https://retrovisionmia.com/assets/retrovision-logo-BHToA3lv.png" group-title="Canales de Musica",Retro vision TV (720p)
 https://5790d294af2dc.streamlock.net/retrovision/retrovision/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/xZSz9Yt.png" group-title="Canales de Musica", Retro TV | SD
+#EXTINF:-1 tvg-logo="https://i.imgur.com/xZSz9Yt.png" group-title="Canales de Musica", Retro TV Music| SD
 http://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/r0tuG2r.jpg" group-title="Canales de Musica", OCKO | SD
