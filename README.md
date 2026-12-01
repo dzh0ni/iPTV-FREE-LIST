@@ -16,9 +16,14 @@ Verificar la disponibilidad de cada enlace corresponde al usuario. Algunos enlac
 
 ## :satellite: Tipo de lista
 
-Lista de reproducción de IPTV para `todo público`
+Lista principal con contenido variado `todo público`
 ```bash
 https://raw.githubusercontent.com/dzh0ni/iPTV-FREE-LIST/master/iptvfreelist.m3u
+```
+
+Lista Retro Toons con contenido Retro Tv y Anime `todo público`
+```bash
+https://raw.githubusercontent.com/dzh0ni/iPTV-FREE-LIST/master/retrotoons.m3u
 ```
 :memo: Pueden usar esta lista en PC, Mac, iPhone, Android, Linux, Raspberry Pi, Smart TV, etc.
 
