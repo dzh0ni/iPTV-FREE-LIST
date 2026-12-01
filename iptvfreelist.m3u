@@ -236,11 +236,31 @@ http://146.19.49.197:81/live/loco_hi/index.m3u8
 #EXTINF:-1 tvg-logo="http://locomotiontv.com/locomotion/aztv_logo.png" group-title="Retro Toons",Anime XTV op2
 http://146.19.49.197:81/live/animextv_hi/index.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/spTSnzcp/Logo-Anime-Visi-n.png" group-title="Retro Toons",Anime Vision HD
+https://daiconnect.com/live/hls/tvup/tvfy-animevision/.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/spTSnzcp/Logo-Anime-Visi-n.png" group-title="Retro Toons",Anime Vision Rakuten HD
+https://daiconnect.com/live/hls/tvup/rk-animevision/.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/TD1wyybD/Logo-Anime-Vision-Classics.png" group-title="Retro Toons",Anime Vision Classics HD
+https://daiconnect.com/live/hls/tvup/tvfy-animevisionclassics/.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/TD1wyybD/Logo-Anime-Vision-Classics.png" group-title="Retro Toons",Anime Vision Classics Rakuten HD
+https://daiconnect.com/live/hls/tvup/rk-animevisionclassics/.m3u8
+
 #EXTINF:-1 tvg-logo="https://gia.tv/streams/logo/208260.png?1796075659" group-title="Retro Toons",Taltal TV Animacion
-https://183.giatvcdn.com/giatv/giatv-TALTALTVANIMACION/TALTALTVANIMACION/chunks.m3u8
+# https://183.giatvcdn.com/giatv/giatv-TALTALTVANIMACION/TALTALTVANIMACION/chunks.m3u8
+https://183.giatvcdn.com/giatv/giatv-TALTALTVANIMACION/TALTALTVANIMACION/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://gia.tv/streams/logo/208260.png?1796075659" group-title="Retro Toons",Taltal TV Animacion 2
-https://183.giatvcdn.com/giatv/giatv-TALTALTVANIMACION2/TALTALTVANIMACION2/chunks.m3u8
+# https://183.giatvcdn.com/giatv/giatv-TALTALTVANIMACION2/TALTALTVANIMACION2/chunks.m3u8
+https://183.giatvcdn.com/giatv/giatv-TALTALTVANIMACION2/TALTALTVANIMACION2/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://gia.tv/streams/logo/208260.png?1796075659" group-title="Retro Toons",Taltal TV City Pop
+https://183.giatvcdn.com/giatvplayout7/giatv-210394/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://gia.tv/streams/logo/208260.png?1796075659" group-title="Retro Toons",Taltal TV HD
+https://183.giatvcdn.com/giatv/giatv-TALTALTVHD/TALTALTVHD/playlist.m3u8
 
 #EXTINF:-1 tvg-name="MAX Anime" tvg-logo="https://i.imgur.com/Oj3hEBh.jpeg" group-title="Retro Toons", MAX Anime
 https://cdnlive.klicgo.net/maxanime/live/playlist.m3u8
@@ -413,6 +433,12 @@ https://183.giatvcdn.com/giatvplayout7/giatv-210702/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.chiletvapp.com/panel/uploads/tv_6a8277aeb3765.jpg" group-title="Retro Toons",El Chavo Animado 24/7
 https://hls.chiletvapp.com/elchavo/stream.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/BvZhr5pW/cla.jpg" group-title="Retro Toons",Clásicos Animados 24/7
+https://183.giatvcdn.com/giatvplayout7/giatv-209599/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/OAdWgww.png" group-title="Retro Toons",La Pantera Rosa 24/7
+https://linear-1069.frequency.stream/mt/plex/1069/hls/master/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgur.com/AMOcgQg.jpg" group-title="Retro Toons",Los Pitufos TV 24/7
 https://imps-smrfs.otteravision.com/imps/smrfs/smrfs.m3u8
