@@ -323,11 +323,6 @@ https://stream.enlineatv.net/hls/retrotv/index.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/KFEXk4c.png" group-title="Retro Toons",Sumaq TV
 https://183.giatvcdn.com/ssh101/ssh101/makins/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://  " group-title="Retro Toons", 
-https://183.giatvcdn.com/giatvplayout7/giatv-211420/playlist.m3u8
-
-https://tvstream.upea.bo/hls/oSs0jSWumTFIIVY97559.m3u8
-
 #https://gia.tv/watchssh101.php?pvod=209474
 #EXTINF:-1 tvg-logo="https://gia.tv/streams/pvod/209474.png?1795047860" group-title="Retro Toons",Teleanimemania España VOD
 https://183.giatvcdn.com/giatvplayout/giatvvod/giatv/movies/pvod/209474/Sherlock_Holmes_1x01_Las_cuatro_firmas___Castellano_y_Galego.mp4/playlist.m3u8
