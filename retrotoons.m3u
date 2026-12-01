@@ -33,11 +33,11 @@ https://serenotv.com/canal-locomotion-90.m3u8
 #EXTINF:-1 tvg-logo="https://serenotv.com/wp-content/uploads/2025/06/locomotion-150x150.jpg" group-title="Retro Toons",Locomotion
 https://serenotv.com/canal-locomotion.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/xQBQyJy/Logo-Locomotion-1.png" group-title="Retro Toons",Locomotion 24/7 HD
+https://183.giatvcdn.com/giatvplayout7/giatv-210075/playlist.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/chkybmzX/Janimotion.png" group-title="Retro Toons",Janimotion
 https://janimotion.com/hls/janimotion/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/oaa8yMT.png" group-title="Retro Toons",AnimeStation 1
-https://183.giatvcdn.com/ssh101/ssh101/livestreamingtv/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="http://locomotiontv.com/locomotion/logo.png" group-title="Retro Toons",Locomotion HD
 http://146.19.49.197:81/live/loco_hi/index.m3u8
@@ -45,8 +45,34 @@ http://146.19.49.197:81/live/loco_hi/index.m3u8
 #EXTINF:-1 tvg-logo="http://locomotiontv.com/locomotion/aztv_logo.png" group-title="Retro Toons",Anime XTV op2
 http://146.19.49.197:81/live/animextv_hi/index.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/spTSnzcp/Logo-Anime-Visi-n.png" group-title="Retro Toons",Anime Vision HD
+https://daiconnect.com/live/hls/tvup/tvfy-animevision/.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/spTSnzcp/Logo-Anime-Visi-n.png" group-title="Retro Toons",Anime Vision Rakuten HD
+https://daiconnect.com/live/hls/tvup/rk-animevision/.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/TD1wyybD/Logo-Anime-Vision-Classics.png" group-title="Retro Toons",Anime Vision Classics HD
+https://daiconnect.com/live/hls/tvup/tvfy-animevisionclassics/.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/TD1wyybD/Logo-Anime-Vision-Classics.png" group-title="Retro Toons",Anime Vision Classics Rakuten HD
+https://daiconnect.com/live/hls/tvup/rk-animevisionclassics/.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/zWkbw8qX/Logo-Canal-Buzz.png" group-title="Retro Toons",Canal Buzz HD
+https://183.giatvcdn.com/ssh101/ssh101/canalbuzz2026/playlist.m3u8
+
 #EXTINF:-1 tvg-logo="https://gia.tv/streams/logo/208260.png?1796075659" group-title="Retro Toons",Taltal TV Animacion
-https://183.giatvcdn.com/giatv/giatv-TALTALTVANIMACION/TALTALTVANIMACION/chunks.m3u8
+# https://183.giatvcdn.com/giatv/giatv-TALTALTVANIMACION/TALTALTVANIMACION/chunks.m3u8
+https://183.giatvcdn.com/giatv/giatv-TALTALTVANIMACION/TALTALTVANIMACION/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://gia.tv/streams/logo/208260.png?1796075659" group-title="Retro Toons",Taltal TV Animacion 2
+# https://183.giatvcdn.com/giatv/giatv-TALTALTVANIMACION2/TALTALTVANIMACION2/chunks.m3u8
+https://183.giatvcdn.com/giatv/giatv-TALTALTVANIMACION2/TALTALTVANIMACION2/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://gia.tv/streams/logo/208260.png?1796075659" group-title="Retro Toons",Taltal TV City Pop
+https://183.giatvcdn.com/giatvplayout7/giatv-210394/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://gia.tv/streams/logo/208260.png?1796075659" group-title="Retro Toons",Taltal TV HD
+https://183.giatvcdn.com/giatv/giatv-TALTALTVHD/TALTALTVHD/playlist.m3u8
 
 #EXTINF:-1 tvg-name="MAX Anime" tvg-logo="https://i.imgur.com/Oj3hEBh.jpeg" group-title="Retro Toons", MAX Anime
 https://cdnlive.klicgo.net/maxanime/live/playlist.m3u8
@@ -77,6 +103,18 @@ https://183.giatvcdn.com/ssh101/ssh101/canallms/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/RUuoMlL.png" group-title="Retro Toons",Canal LMS SD op2
 https://183.giatvcdn.com/ssh101/ssh101/canalvariado4/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/rGcqpm4Z/Delmi.png" group-title="Retro Toons",Delmi HD
+https://183.giatvcdn.com/giatvplayout7/giatv-209474/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Jwj0w8hH/Delmi-TV.png" group-title="Retro Toons",Delmi TV HD
+https://183.giatvcdn.com/giatvplayout7/giatv-210634/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/FL5hwK9w/Delmi-Galicia.png" group-title="Retro Toons",Delmi Galicia HD
+https://183.giatvcdn.com/giatvplayout7/giatv-210596/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://127.0.0.1" group-title="Retro Toons",ENT Classic HD
+https://cdn.40mediagroup.com/live/c7eds/ENT_Classics/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 tvg-logo="https://xtrematv.com/wp-content/uploads/2023/05/LOGO-2023-XT-chico.png" group-title="Retro Toons",Xtrema TV Cartoons
 https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8
@@ -120,14 +158,20 @@ https://cloudvideo.servers10.com:8081/8020/index.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/52_Dreiko_TV.png" group-title="Retro Toons",Dreiko TV op2
 https://cloudvideo.servers10.com:8081/8020/tracks-v1a1/mono.m3u8
 
+#EXTINF:-1 tvg-logo="https://127.0.0.1" group-title="Retro Toons",Totoro HD
+https://183.giatvcdn.com/ssh101/ssh101/totorohd/playlist.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.imgur.com/5OYccJH.png" group-title="Retro Toons",Gogoplay TV
 https://183.giatvcdn.com/giatv/giatv-NEOGOGOPLAY/NEOGOGOPLAY/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/9crh886.png" group-title="Retro Toons",Retro Tv
+#EXTINF:-1 tvg-logo="https://i.imgur.com/9crh886.png" group-title="Retro Toons",Retro TV Online
 https://stream.enlineatv.net/hls/retrotv/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgur.com/KFEXk4c.png" group-title="Retro Toons",Sumaq TV
 https://183.giatvcdn.com/ssh101/ssh101/makins/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/pBZrJ3MJ/Logo-Primired.png" group-title="Retro Toons",Primired HD
+https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/playlist.m3u8
 
 #https://gia.tv/watchssh101.php?pvod=209474
 #EXTINF:-1 tvg-logo="https://gia.tv/streams/pvod/209474.png?1795047860" group-title="Retro Toons",Teleanimemania España VOD
@@ -205,7 +249,10 @@ https://srt01.logicahost.com.br/senal3/index.m3u8
 #EXTINF:-1 tvg-logo="https://ssh101.com/img/simptestnews.jpg" group-title="Retro Toons",Los Simpsons 24/7
 https://183.giatvcdn.com/ssh101/ssh101/simptestnews/playlist.m3u8
 
-# https://ssh101.com/
+#EXTINF:-1 tvg-logo="https://gia.tv/streams/logo/209173.jpg?1796085257" group-title="Retro Toons",Dragon Ball 24/7
+# https://183.giatvcdn.com/giatv/giatv-dball/dball/chunks.m3u8
+https://183.giatvcdn.com/giatv/giatv-dball/dball/playlist.m3u8
+
 #EXTINF:-1 tvg-logo="https://ssh101.com/img/dbsuperlat.jpg" group-title="Retro Toons",Dragon Ball Super Latino 24/7
 https://183.giatvcdn.com/ssh101/ssh101/dbsuperlat/playlist.m3u8
 
@@ -217,6 +264,12 @@ https://183.giatvcdn.com/giatvplayout7/giatv-210702/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.chiletvapp.com/panel/uploads/tv_6a8277aeb3765.jpg" group-title="Retro Toons",El Chavo Animado 24/7
 https://hls.chiletvapp.com/elchavo/stream.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/BvZhr5pW/cla.jpg" group-title="Retro Toons",Clásicos Animados 24/7
+https://183.giatvcdn.com/giatvplayout7/giatv-209599/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/OAdWgww.png" group-title="Retro Toons",La Pantera Rosa 24/7
+https://linear-1069.frequency.stream/mt/plex/1069/hls/master/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgur.com/AMOcgQg.jpg" group-title="Retro Toons",Los Pitufos TV 24/7
 https://imps-smrfs.otteravision.com/imps/smrfs/smrfs.m3u8

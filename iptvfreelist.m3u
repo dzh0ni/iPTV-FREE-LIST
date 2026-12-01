@@ -307,6 +307,9 @@ https://183.giatvcdn.com/giatvplayout7/giatv-210634/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/FL5hwK9w/Delmi-Galicia.png" group-title="Retro Toons",Delmi Galicia HD
 https://183.giatvcdn.com/giatvplayout7/giatv-210596/playlist.m3u8
 
+#EXTINF:-1 tvg-logo="https://127.0.0.1" group-title="Retro Toons",ENT Classic HD
+https://cdn.40mediagroup.com/live/c7eds/ENT_Classics/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
+
 #EXTINF:-1 tvg-logo="https://xtrematv.com/wp-content/uploads/2023/05/LOGO-2023-XT-chico.png" group-title="Retro Toons",Xtrema TV Cartoons
 https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8
 # https://stmv3.voxtvhd.com.br/xtremaretrocartoons/xtremaretrocartoons/playlist.m3u8
