@@ -71,7 +71,6 @@ Puedes cargar cualquier lista M3U en un reproductor web:
 | OTT Navigator | M3U/M3U8 + Xtream Codes | [Google Play](https://play.google.com/store/apps/details?id=appnovatica.tv) |
 | IPTV Pro | M3U/M3U8 + Xtream Codes (De paga) | [Google Play](https://play.google.com/store/apps/details?id=ru.iptvremote.android.iptv.pro) |
 | Kodi | M3U/M3U8 (Add-on PVR IPTV Simple) | [Descargar](https://kodi.tv/download/android/) |
-| VLC | M3U/M3U8 | [Descargar](https://www.videolan.org/vlc/download-android.html) |
 
 ## 📡 lista github.com/iptv-org
 * [GitHub](https://github.com/iptv-org/iptv) - Proyecto Oficial
