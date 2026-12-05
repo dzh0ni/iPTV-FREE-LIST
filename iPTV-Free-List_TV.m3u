@@ -446,6 +446,9 @@ https://srt01.logicahost.com.br/senal3/index.m3u8
 #EXTINF:-1 tvg-logo="https://ssh101.com/img/simptestnews.jpg" group-title="Retro Toons",Los Simpsons 24/7
 https://183.giatvcdn.com/ssh101/ssh101/simptestnews/playlist.m3u8
 
+#EXTINF:-1 tvg-name="Dodo Tv" tvg-logo="https://www.chiletvapp.com/admin/uploads/mobile_69d30a4bb93e8.jpg" group-title="Retro Toons", Dodo Tv
+https://cloud5.streaminglivehd.com:3651/hybrid/play.m3u8?ChileTv
+
 #EXTINF:-1 tvg-logo="https://gia.tv/streams/logo/209173.jpg?1796085257" group-title="Retro Toons",Dragon Ball 24/7
 # https://183.giatvcdn.com/giatv/giatv-dball/dball/chunks.m3u8
 https://183.giatvcdn.com/giatv/giatv-dball/dball/playlist.m3u8
