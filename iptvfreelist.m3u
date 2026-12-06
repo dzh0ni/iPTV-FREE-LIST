@@ -22,13 +22,13 @@
 # 06. 📺 Radios Internacionales con Video
 # 07. 🎵 Canales de Musica
 # 08. 🎶 Videos de Musica
-# 09. 📺 Anime (Locomotion TV y Anime XTV)
-# 10. ⚽ Canales de Deportes
-# 11. 🌎 Canales de Costa Rica
-# 12. 🇲🇽 Canales Mexicanos
-# 13. 🇵🇪 Canales Peruanos
-# 14. 🇯🇵 Canales Japoneses
-# 15. 🌐 Canales Miscelaneos (No Clasificados)
+# 09. ⚽ Canales de Deportes
+# 10. 🌎 Canales de Costa Rica
+# 11. 🇲🇽 Canales Mexicanos
+# 12. 🇵🇪 Canales Peruanos
+# 13. 🇯🇵 Canales Japoneses
+# 14. 🌐 Canales Miscelaneos (No Clasificados)
+# 15. 📺 Anime (Locomotion TV y Anime XTV)
 # ============================================================
 
 # ============================================================
@@ -271,7 +271,7 @@ https://183.giatvcdn.com/giatv/giatv-TALTALTVHD/TALTALTVHD/playlist.m3u8
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://gia.tv/streams/pptv/210394.jpeg?1796248574",City Pop Japones
 https://183.giatvcdn.com/giatvplayout7/giatv-210394/playlist.m3u8
 
-#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/Oj3hEBh.jpeg", MAX Anime
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/Oj3hEBh.jpeg",MAX Anime
 https://cdnlive.klicgo.net/maxanime/live/playlist.m3u8
 
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://can-live.com/pictures/adn_tv_1780314204.png",ADN TV Plus FR
@@ -295,7 +295,7 @@ https://183.giatvcdn.com/ssh101/ssh101/foxkids2/playlist.m3u8
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://cncity.live/assets/logo.png",CN City
 https://envivo.cncity.live/hls/envivo.m3u8
 
-#EXTINF:-1 tvg-logo="https://can-live.com/pictures/cartoon-cartoons_1795478416.jpg" group-title="Retro Toons", Cartoon Cartoons
+#EXTINF:-1 tvg-logo="https://can-live.com/pictures/cartoon-cartoons_1795478416.jpg" group-title="Retro Toons",Cartoon Cartoons
 https://cartooncartoons.thatsoretro.com/hls/stream.m3u8
 
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/RUuoMlL.png",Canal LMS HD
@@ -422,7 +422,7 @@ https://acceso.mediosdecostarica.com:3873/hybrid/play.m3u8
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://image.winudf.com/v2/image1/Y29tLnByb2RzaXMucGFudGFsbGFjbGFzaWNhX3NjcmVlbl8wXzE2NzE4MjM4NzRfMDgy/screen-0.jpg?fakeurl=1&type=.jpg",Pantalla Clásica
 https://183.giatvcdn.com/ssh101/ssh101/pantallaclasics/playlist.m3u8
 
-#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://gia.tv/streams/pptv/210370.png?1796248591", GMM Terror
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://gia.tv/streams/pptv/210370.png?1796248591",GMM Terror
 https://183.giatvcdn.com/giatvplayout7/giatv-210370/playlist.m3u8
 
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://www.m3u.cl/logo/21_Retro_Music_Television.png",Retro Music Television
@@ -449,7 +449,7 @@ https://srt01.logicahost.com.br/senal3/index.m3u8
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://ssh101.com/img/simptestnews.jpg",Los Simpsons 24/7
 https://183.giatvcdn.com/ssh101/ssh101/simptestnews/playlist.m3u8
 
-#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://www.chiletvapp.com/admin/uploads/mobile_69d30a4bb93e8.jpg", Dodo Tv
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://www.chiletvapp.com/admin/uploads/mobile_69d30a4bb93e8.jpg",Dodo Tv
 https://cloud5.streaminglivehd.com:3651/hybrid/play.m3u8?ChileTv
 
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://gia.tv/streams/logo/209173.jpg?1796085257",Dragon Ball 24/7
@@ -485,63 +485,63 @@ https://183.giatvcdn.com/giatvplayout7/giatv-210858/playlist.m3u8
 
 # ============ Radios Chilenas ============
 
-#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="", Radio Nuevo Mundo (88.9 FM Ovalle)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="",Radio Nuevo Mundo (88.9 FM Ovalle)
 http://190.82.105.90:8012/stream/1/
 
-#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="", Radio Bio Bio Valdivia (88.9 FM Valdivia)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="",Radio Bio Bio Valdivia (88.9 FM Valdivia)
 https://unlimited3-cl.dps.live/biobiovaldivia/aac/icecast.audio
 
-#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="", Agricultura (92.1 FM)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="",Agricultura (92.1 FM)
 http://unlimited3-cl.dps.live/agricultura/aac/icecast.audio
 
-#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="", La Clave (92.9 FM)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="",La Clave (92.9 FM)
 http://tunein.digitalproserver.com/laclavebb.aac
 
-#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="", Universo (93.7 FM)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="",Universo (93.7 FM)
 http://unlimited3-cl.dps.live/universo/mp3/icecast.audio
 
-#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="", Radio Bio Bio Valparaiso (96.7 FM Valparaiso)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="",Radio Bio Bio Valparaiso (96.7 FM Valparaiso)
 https://unlimited3-cl.dps.live/biobiovalparaiso/aac/icecast.audio
 
-#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="", Radio Bio Bio Puerto Montt (94.9 Puerto Montt)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="",Radio Bio Bio Puerto Montt (94.9 Puerto Montt)
 https://unlimited3-cl.dps.live/biobiopuertomontt/aac/icecast.audio
 
-#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="", Beethoven (96.5 FM)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="",Beethoven (96.5 FM)
 http://unlimited3-cl.dps.live/beethovenfm/go/audio/now/livestream1.m3u8
 
-#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="", Radio Bio Bio Concepcion (98.1 FM Concepcion)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="",Radio Bio Bio Concepcion (98.1 FM Concepcion)
 https://unlimited3-cl.dps.live/biobioconcepcion/aac/icecast.audio
 
-#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="", Radio Bio Bio Santiago (99.7 FM)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="",Radio Bio Bio Santiago (99.7 FM)
 http://unlimited11-cl.dps.live/biobiosantiago/aac/icecast.audio
 
-#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="", Paula FM (100.5 FM)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="",Paula FM (100.5 FM)
 http://unlimited1-us.dps.live/radiopaula/go/audio/now/livestream1.m3u8
 
-#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="", Radio Las Nieves (102.9 FM Puerto Aysen)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="",Radio Las Nieves (102.9 FM Puerto Aysen)
 http://audio2.tustreaming.cl:8044/stream
 
-#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="", Radio Bio Bio Osorno (106.5 FM Osorno)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="",Radio Bio Bio Osorno (106.5 FM Osorno)
 https://unlimited3-cl.dps.live/biobioosorno/aac/icecast.audio
 
-#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="", Cooperativa (106.7 FM)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="",Cooperativa (106.7 FM)
 http://unlimited3-cl.dps.live/cooperativafm/aac/icecast.audio
 
-#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="", Radio Galaxia (Online)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="",Radio Galaxia (Online)
 http://sscl.denialstream.com:8830/;stream/1.mp3
 
-#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="", Nuevo Mundo (930 AM)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="",Nuevo Mundo (930 AM)
 http://190.82.105.90:8012/;
 
-#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="", Punto Siete (Valparaiso)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="",Punto Siete (Valparaiso)
 http://unlimited3-cl.dps.live/p7valparaiso/aac/icecast.audio
 
-#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="", Mi Radio (La Serena)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="",Mi Radio (La Serena)
 http://s6.jcwebnew.com:9020/stream
 
 # ============ Radios Chilenas con Video ============
 
-#EXTINF:-1 group-title="Radios Chilenas con Video" tvg-logo="https://i.imgur.com/TeOq7Om.jpg", Futuro TV | SD
+#EXTINF:-1 group-title="Radios Chilenas con Video" tvg-logo="https://i.imgur.com/TeOq7Om.jpg",Futuro TV | SD
 http://unlimited6-cl.dps.live/futurotv/futurotv.smil/playlist.m3u8
 
 #EXTINF:-1 group-title="Radios Chilenas con Video" tvg-logo="https://www.m3u.cl/logo/389_Radio_Fantasia_TV.png",Radio Fantasia TV | CL
@@ -579,33 +579,33 @@ https://unlimited2-cl-isp.dps.live/pudahueltv/pudahueltv.smil/playlist.m3u8?Play
 
 # ============ Radios Internacionales ============
 
-#EXTINF:-1 group-title="Radios Internacionales" tvg-logo="", SBS Pop Asia
+#EXTINF:-1 group-title="Radios Internacionales" tvg-logo="",SBS Pop Asia
 https://sbs-ice.streamguys1.com/sbs-popasia-sbs-web
 
-#EXTINF:-1 group-title="Radios Internacionales" tvg-logo="", Anison FM
+#EXTINF:-1 group-title="Radios Internacionales" tvg-logo="",Anison FM
 http://pool.anison.fm:9000/AniSonFM(320)
 
-#EXTINF:-1 group-title="Radios Internacionales" tvg-logo="", JapanNext Radio
+#EXTINF:-1 group-title="Radios Internacionales" tvg-logo="",JapanNext Radio
 http://perseus.shoutca.st:8803/stream
 
-#EXTINF:-1 group-title="Radios Internacionales" tvg-logo="", Los 40 (España)
+#EXTINF:-1 group-title="Radios Internacionales" tvg-logo="",Los 40 (España)
 http://20043.live.streamtheworld.com/LOS40_SC
 
-#EXTINF:-1 group-title="Radios Internacionales" tvg-logo="", Super Tokio Radio
+#EXTINF:-1 group-title="Radios Internacionales" tvg-logo="",Super Tokio Radio
 http://streamer.radio.co/s83eb8ff39/listen
 
-#EXTINF:-1 group-title="Radios Internacionales" tvg-logo="", Anime Nexus (Mexico)
+#EXTINF:-1 group-title="Radios Internacionales" tvg-logo="",Anime Nexus (Mexico)
 http://radio.animenexus.mx:8000/animenexus
 
-#EXTINF:-1 group-title="Radios Internacionales" tvg-logo="", Pop Radio (Argentina)
+#EXTINF:-1 group-title="Radios Internacionales" tvg-logo="",Pop Radio (Argentina)
 http://popradio.stweb.tv:1935/popradio/live/playlist.m3u8
 
-#EXTINF:-1 group-title="Radios Internacionales" tvg-logo="", Antena 1 (Brasil)
+#EXTINF:-1 group-title="Radios Internacionales" tvg-logo="",Antena 1 (Brasil)
 https://antenaone.crossradio.com.br/stream/1
 
 # ============ Radios Internacionales con Video ============
 
-#EXTINF:-1 group-title="Radios Internacionales con Video" tvg-logo="", Radio Delta International 
+#EXTINF:-1 group-title="Radios Internacionales con Video" tvg-logo="",Radio Delta International 
 https://w1.mediastreaming.it/deltainternational/livestream/chunklist_w1146403839.m3u8
 
 # ============ Canales de Musica ============
@@ -613,31 +613,31 @@ https://w1.mediastreaming.it/deltainternational/livestream/chunklist_w1146403839
 #EXTINF:-1 group-title="Canales de Musica" tvg-logo="https://retrovisionmia.com/assets/retrovision-logo-BHToA3lv.png",Retro vision TV (720p)
 https://5790d294af2dc.streamlock.net/retrovision/retrovision/playlist.m3u8
 
-#EXTINF:-1 group-title="Canales de Musica" tvg-logo="https://i.imgur.com/xZSz9Yt.png", Retro TV Music| SD
+#EXTINF:-1 group-title="Canales de Musica" tvg-logo="https://i.imgur.com/xZSz9Yt.png",Retro TV Music| SD
 http://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8
 
-#EXTINF:-1 group-title="Canales de Musica" tvg-logo="https://i.imgur.com/r0tuG2r.jpg", OCKO | SD
+#EXTINF:-1 group-title="Canales de Musica" tvg-logo="https://i.imgur.com/r0tuG2r.jpg",OCKO | SD
 https://ocko-live-dash.ssl.cdn.cra.cz/cra_live2/ocko.stream.1.smil/master.m3u8
 
-#EXTINF:-1 group-title="Canales de Musica" tvg-logo="https://i.imgur.com/r0tuG2r.jpg", Ocko Star | SD
+#EXTINF:-1 group-title="Canales de Musica" tvg-logo="https://i.imgur.com/r0tuG2r.jpg",Ocko Star | SD
 http://ocko-live.ssl.cdn.cra.cz/channels/ocko_gold/playlist/cze/live_hq.m3u8
 
-#EXTINF:-1 group-title="Canales de Musica" tvg-logo="https://i.imgur.com/r0tuG2r.jpg", Ocko Expres | SD
+#EXTINF:-1 group-title="Canales de Musica" tvg-logo="https://i.imgur.com/r0tuG2r.jpg",Ocko Expres | SD
 http://ocko-live.ssl.cdn.cra.cz/channels/ocko_expres/playlist/cze/live_hq.m3u8
 
-#EXTINF:-1 group-title="Canales de Musica" tvg-logo="https://i.imgur.com/ymqDUXV.jpg", Radio Piterpan TV | HD
+#EXTINF:-1 group-title="Canales de Musica" tvg-logo="https://i.imgur.com/ymqDUXV.jpg",Radio Piterpan TV | HD
 https://58d921499d3d3.streamlock.net/RadioPiterpanTV/livestream/chunklist_w197826966.m3u8
 
-#EXTINF:-1 group-title="Canales de Musica" tvg-logo="https://i.imgur.com/C8YNW12.png", Radio Bella & Monella TV | HD
+#EXTINF:-1 group-title="Canales de Musica" tvg-logo="https://i.imgur.com/C8YNW12.png",Radio Bella & Monella TV | HD
 https://58d921499d3d3.streamlock.net/RadioBelllaemonellaTV/livestream/chunklist_w1052766946.m3u8
 
-#EXTINF:-1 group-title="Canales de Musica" tvg-logo="https://i.imgur.com/GauQ7G6.png", Radio Birikina TV | HD
+#EXTINF:-1 group-title="Canales de Musica" tvg-logo="https://i.imgur.com/GauQ7G6.png",Radio Birikina TV | HD
 https://56b50ada2d659.streamlock.net/RadioBirikinaTV/livestream/chunklist_w130186106.m3u8
 
-#EXTINF:-1 group-title="Canales de Musica" tvg-logo="https://i.imgur.com/k148m11.jpg", Radio Sorriso TV | HD
+#EXTINF:-1 group-title="Canales de Musica" tvg-logo="https://i.imgur.com/k148m11.jpg",Radio Sorriso TV | HD
 https://56b50ada2d659.streamlock.net/RadioSorrrisoTV/livestream/chunklist_w800169359.m3u8
 
-#EXTINF:-1 group-title="Canales de Musica" tvg-logo="https://i.imgur.com/0d9OjHQ.jpg", Company TV | HD
+#EXTINF:-1 group-title="Canales de Musica" tvg-logo="https://i.imgur.com/0d9OjHQ.jpg",Company TV | HD
 https://5929b138b139d.streamlock.net/CompanyTV/smil:CompanyTV.smil/master.m3u8
 
 #EXTINF:-1 group-title="Canales de Musica" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Vintage Music | CR
@@ -735,39 +735,12 @@ https://ia601506.us.archive.org/5/items/BonusProject11/Bonus%20Project%2011.mp4
 #EXTINF:-1 group-title="Video Musica" tvg-logo="https://i.imgur.com/4lsDBlE.png",Bonus Project 14 - Salsa Mix
 https://ia601508.us.archive.org/26/items/BonusProject14/Bonus%20Project%2014.mp4
 
-# ============ Anime ============
-
-# 📺 Locomotion Lista
-# 📜 LISTA M3U (IPTV) http://locomotiontv.com/envivo/xtv/m3u
-# 📅 GUÍA XMLTV (EPG): http://epg.locomotiontv.com/guia.xml
-
-#EXTINF:-1 group-title="Anime" tvg-logo="http://locomotiontv.com/locomotion/logo.png" tvg-id="Locomotion" tvg-name="Locomotion",Locomotion (Principal)
-http://51.222.85.85:81/hls/loco/index.m3u8
-
-#EXTINF:-1 group-title="Anime" tvg-logo="http://locomotiontv.com/locomotion/logo.png" tvg-id="Locomotion" tvg-name="Locomotion",Locomotion (High Quality)
-http://146.19.49.197:81/live/loco_hi/index.m3u8
-
-#EXTINF:-1 group-title="Anime" tvg-logo="http://locomotiontv.com/locomotion/logo.png" tvg-id="Locomotion" tvg-name="Locomotion",Locomotion (Low Quality)
-http://146.19.49.197:81/live/loco_low/index.m3u8
-
-#EXTINF:-1 group-title="Anime" tvg-logo="http://locomotiontv.com/locomotion/logo.png" tvg-id="Locomotion" tvg-name="Locomotion",Locomotion (Adaptable)
-http://146.19.49.197:81/live/loco.m3u8
-
-#EXTINF:-1 group-title="Anime" tvg-logo="http://locomotiontv.com/locomotion/aztv_logo.png" tvg-id="AZTV" tvg-name="AnimeZoneTV",AnimeZoneTV
-http://animezonetv.com/hls/stream.m3u8
-
-#EXTINF:-1 group-title="Anime" tvg-logo="http://locomotiontv.com/locomotion/aztv_logo.png" tvg-id="animextv" tvg-name="Anime XTV",Anime XTV (High Server 1)
-http://animezonetv.net:81/live_hls/animetest/index.m3u8
-
-#EXTINF:-1 group-title="Anime" tvg-logo="http://locomotiontv.com/locomotion/aztv_logo.png" tvg-id="animextv" tvg-name="Anime XTV",Anime XTV (High Server 2)
-http://146.19.49.197:81/live/animextv_hi/index.m3u8
-
 # ============ Canales de Deportes ============
 
-#EXTINF:-1 group-title="Canales de Deportes" tvg-logo="https://i.imgur.com/8cnXJcu.png", Red Bull TV | FHD
+#EXTINF:-1 group-title="Canales de Deportes" tvg-logo="https://i.imgur.com/8cnXJcu.png",Red Bull TV | FHD
 https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
 
-#EXTINF:-1 group-title="Canales de Deportes" tvg-logo="https://i.imgur.com/KO9XhLU.png", Sporting | HD
+#EXTINF:-1 group-title="Canales de Deportes" tvg-logo="https://i.imgur.com/KO9XhLU.png",Sporting | HD
 http://unlimited6-cl.dps.live/sportinghd/sportinghd.smil/playlist.m3u8
 
 #EXTINF:-1 group-title="Canales de Deportes" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Valparaiso Sporting | CL
@@ -781,17 +754,17 @@ https://cdnlive.klicgo.net/esportsmax/live/playlist_dvr.m3u8
 
 # ============ Canales de Costa Rica ============
 
-#EXTINF:-1 group-title="Canales de Costa Rica" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Multimedios_Television.png/200px-Multimedios_Television.png", Multimedios (Costa Rica)
+#EXTINF:-1 group-title="Canales de Costa Rica" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Multimedios_Television.png/200px-Multimedios_Television.png",Multimedios (Costa Rica)
 http://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8?ref=http://www.multimedios.com
 
 # https://xtrematv.com/?num=1
-#EXTINF:-1 group-title="Canales de Costa Rica" tvg-logo="https://xtrematv.com/wp-content/uploads/2025/11/logo-600x250-1.png", Extrema TV
+#EXTINF:-1 group-title="Canales de Costa Rica" tvg-logo="https://xtrematv.com/wp-content/uploads/2025/11/logo-600x250-1.png",Extrema TV
 https://vtm1.msinteractiva.com/canal1/canal1/playlist.m3u8
 
-#EXTINF:-1 group-title="Canales de Costa Rica" tvg-logo="https://imgur.com/PS3hllN.png", Extrema TV (Costa Rica)
+#EXTINF:-1 group-title="Canales de Costa Rica" tvg-logo="https://imgur.com/PS3hllN.png",Extrema TV (Costa Rica)
 http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
 
-#EXTINF:-1 group-title="Canales de Costa Rica" tvg-logo="https://imgur.com/PS3hllN.png", Extrema TV (Costa Rica)
+#EXTINF:-1 group-title="Canales de Costa Rica" tvg-logo="https://imgur.com/PS3hllN.png",Extrema TV (Costa Rica)
 # https://5bf8041cb3fed.streamlock.net:443/extrematv/extrematv/playlist.m3u8
 https://627bb251f23c7.streamlock.net:444/ExtremaTV/ExtremaTV/playlist.m3u8 
 
@@ -800,22 +773,22 @@ https://627bb251f23c7.streamlock.net:444/ExtremaKids/ExtremaKids/playlist.m3u8
 
 # ============ Canales Mexicanos ============
 
-#EXTINF:-1 group-title="Canales Mexicanos" tvg-logo="https://i.imgur.com/897e9wy.png", Teleritmo | SD
+#EXTINF:-1 group-title="Canales Mexicanos" tvg-logo="https://i.imgur.com/897e9wy.png",Teleritmo | SD
 http://mdstrm.com/live-stream-playlist/57b4dc126338448314449d0c.m3u8
 
-#EXTINF:-1 group-title="Canales Mexicanos" tvg-logo="https://i.imgur.com/kaRhACw.png", Sipse TV Cancun | HD
+#EXTINF:-1 group-title="Canales Mexicanos" tvg-logo="https://i.imgur.com/kaRhACw.png",Sipse TV Cancun | HD
 https://webprod.sipse.com.mx:8080/show/tvcun.m3u8
 
-#EXTINF:-1,640x360,b:2.jpg" group-title="Canales Mexicanos", Sipse TV Cancun
+#EXTINF:-1,640x360,b:2.jpg" group-title="Canales Mexicanos",Sipse TV Cancun
 https://webprod.sipse.com.mx:8080/show/tvcun.m3u8
 
-#EXTINF:-1 group-title="Canales Mexicanos" tvg-logo="http://tvonlinegratis.com/wp-content/uploads/2014/06/Canal10-Chiapas-Logo-300x300.jpg", Canal 10 Chiapas
+#EXTINF:-1 group-title="Canales Mexicanos" tvg-logo="http://tvonlinegratis.com/wp-content/uploads/2014/06/Canal10-Chiapas-Logo-300x300.jpg",Canal 10 Chiapas
 https://5ca9af4645e15.streamlock.net/chiapas/videochiapas/chunklist_w462891777.m3u8
 
-#EXTINF:-1 group-title="Canales Mexicanos" tvg-logo="https://ii.ct-stc.com/2/logos/empresas/2016/03/29/6cb2130990c748ada472thumbnail.png", Canal 6 (Michoacan)
+#EXTINF:-1 group-title="Canales Mexicanos" tvg-logo="https://ii.ct-stc.com/2/logos/empresas/2016/03/29/6cb2130990c748ada472thumbnail.png",Canal 6 (Michoacan)
 http://streamingcws20.com:1935/canal6mich/videocanal6mich/chunklist_w848387750.m3u8
 
-#EXTINF:-1 group-title="Canales Mexicanos" tvg-logo="https://i.imgur.com/k2T6u4G.png", Miami TV | HD | Mexico
+#EXTINF:-1 group-title="Canales Mexicanos" tvg-logo="https://i.imgur.com/k2T6u4G.png",Miami TV | HD | Mexico
 https://59ec5453559f0.streamlock.net/mexicotv/smil:miamitvmexico/chunklist_w1931827340_b1896000.m3u8
 
 #EXTINF:-1 group-title="Canales Mexicanos" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",AMX Noticias | MX
@@ -826,7 +799,7 @@ https://60417ddeaf0d9.streamlock.net:443/canal66/smil:canal66.smil/playlist.m3u8
 
 # ============ Canales Peruanos ============
 
-#EXTINF:-1 group-title="Canales Peruanos" tvg-logo="https://i.imgur.com/Xwbpj7i.jpg", Ovacion | SD
+#EXTINF:-1 group-title="Canales Peruanos" tvg-logo="https://i.imgur.com/Xwbpj7i.jpg",Ovacion | SD
 http://cdn2.ujjina.com:1935/iptvovacion1/liveovacion1tv/playlist.m3u8
 
 #EXTINF:-1 group-title="Canales Peruanos" tvg-logo="https://www.m3u.cl/logo/43_Turbo_Mix_TV.png",Turbo Mix TV | PE
@@ -834,13 +807,13 @@ https://7.innovatestream.pe:19360/turbomixoficial/turbomixoficial.m3u8?PlaylistM
 
 # ============ Canales Japoneses ============
 
-#EXTINF:-1 group-title="Canales Japoneses" tvg-logo="https://i.imgur.com/fFgKYAw.png", Shop Channel | SD
+#EXTINF:-1 group-title="Canales Japoneses" tvg-logo="https://i.imgur.com/fFgKYAw.png",Shop Channel | SD
 https://stream3.shopch.jp/httporiginlivech1/ch1.stream_1280p/chunklist.m3u8
 
-#EXTINF:-1 group-title="Canales Japoneses" tvg-logo="https://i.imgur.com/fFgKYAw.png", Shop Channel | HD
+#EXTINF:-1 group-title="Canales Japoneses" tvg-logo="https://i.imgur.com/fFgKYAw.png",Shop Channel | HD
 http://stream1.shopch.jp/HLS/out1/prog_index.m3u8
 
-#EXTINF:-1 group-title="Canales Japoneses" tvg-logo="https://i.imgur.com/8crfd4t.jpg", TV Asahi | SD
+#EXTINF:-1 group-title="Canales Japoneses" tvg-logo="https://i.imgur.com/8crfd4t.jpg",TV Asahi | SD
 https://tvasahi.mov3.co/hls/tvasahi.m3u8
 
 # ============ Canales Miscelaneos ============
@@ -874,6 +847,33 @@ http://k4.usastreams.com/videotour/videotour/playlist.m3u8?PlaylistM3UCL
 
 #EXTINF:-1 group-title="Canales Miscelaneos" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Cadena Elite | ES
 https://cloudvideo.servers10.com:8081/8004/index.m3u8?PlaylistM3UCL
+
+# ============ Anime ============
+
+# 📺 Locomotion Lista
+# 📜 LISTA M3U (IPTV) http://locomotiontv.com/envivo/xtv/m3u
+# 📅 GUÍA XMLTV (EPG): http://epg.locomotiontv.com/guia.xml
+
+#EXTINF:-1 group-title="Anime" tvg-logo="http://locomotiontv.com/locomotion/logo.png" tvg-id="Locomotion" tvg-name="Locomotion",Locomotion (Principal)
+http://51.222.85.85:81/hls/loco/index.m3u8
+
+#EXTINF:-1 group-title="Anime" tvg-logo="http://locomotiontv.com/locomotion/logo.png" tvg-id="Locomotion" tvg-name="Locomotion",Locomotion (High Quality)
+http://146.19.49.197:81/live/loco_hi/index.m3u8
+
+#EXTINF:-1 group-title="Anime" tvg-logo="http://locomotiontv.com/locomotion/logo.png" tvg-id="Locomotion" tvg-name="Locomotion",Locomotion (Low Quality)
+http://146.19.49.197:81/live/loco_low/index.m3u8
+
+#EXTINF:-1 group-title="Anime" tvg-logo="http://locomotiontv.com/locomotion/logo.png" tvg-id="Locomotion" tvg-name="Locomotion",Locomotion (Adaptable)
+http://146.19.49.197:81/live/loco.m3u8
+
+#EXTINF:-1 group-title="Anime" tvg-logo="http://locomotiontv.com/locomotion/aztv_logo.png" tvg-id="AZTV" tvg-name="AnimeZoneTV",AnimeZoneTV
+http://animezonetv.com/hls/stream.m3u8
+
+#EXTINF:-1 group-title="Anime" tvg-logo="http://locomotiontv.com/locomotion/aztv_logo.png" tvg-id="animextv" tvg-name="Anime XTV",Anime XTV (High Server 1)
+http://animezonetv.net:81/live_hls/animetest/index.m3u8
+
+#EXTINF:-1 group-title="Anime" tvg-logo="http://locomotiontv.com/locomotion/aztv_logo.png" tvg-id="animextv" tvg-name="Anime XTV",Anime XTV (High Server 2)
+http://146.19.49.197:81/live/animextv_hi/index.m3u8
 
 # ============================================================
 # 📡 FINAL DE LA PLAYLIST
