@@ -113,623 +113,626 @@ http://unlimited6-cl.dps.live/c9/c9.smil/c9/livestream1/chunks.m3u8
 #EXTINF:-1 group-title="IPTV Free List" tvg-logo="http://chileiptv.cl/img/logos/file_1522637574.png",RedBull TV
 https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_928.m3u8
 
-#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://127.0.0.1",Dance FM * | CL
+#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Dance FM * | CL
 https://5eaccbab48461.streamlock.net:1936/dancefm_1/dancefm_1/playlist.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://127.0.0.1",Caracola TV * | CL
+#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Caracola TV * | CL
 https://wifispeed.trapemn.tv:1936/comunales/caracola-tv/playlist.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://127.0.0.1",La Granja TV | CL
+#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",La Granja TV | CL
 https://oracle.streaminghd.cl/8126/8126/playlist.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://127.0.0.1",Mega | CL
+#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Mega | CL
 https://unlimited1-cl-isp.dps.live/mega/mega.smil/playlist.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://127.0.0.1",U Chile TV | CL
+#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",U Chile TV | CL
 https://unlimited1-cl-isp.dps.live/uchiletv/uchiletv.smil/playlist.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://127.0.0.1",UCV | CL
+#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",UCV | CL
 https://unlimited2-cl-isp.dps.live/ucvtv2/ucvtv2.smil/playlist.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://127.0.0.1",Campus TV | CL
+#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Campus TV | CL
 https://unlimited1-cl-isp.dps.live/campustv/campustv.smil/playlist.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://127.0.0.1",Universidad Autonoma TV | CL
+#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Universidad Autonoma TV | CL
 https://unlimited1-cl-isp.dps.live/uatv/uatv.smil/playlist.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://127.0.0.1",UMAG TV | CL
+#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",UMAG TV | CL
 https://tls-cl.cdnz.cl/umag1/ngrp:live_all/playlist.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://127.0.0.1",Chile Channel | CL
+#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Chile Channel | CL
 https://v2.tustreaming.cl/chilechannel/index.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://127.0.0.1",Antofagasta TV | CL
+#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Antofagasta TV | CL
 https://unlimited1-cl-isp.dps.live/atv/atv.smil/playlist.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://127.0.0.1",Holvoet TV | CL
+#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Holvoet TV | CL
 https://unlimited1-cl-isp.dps.live/holvoettv/holvoettv.smil/playlist.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://127.0.0.1",Atacama Noticias TV | CL
+#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Atacama Noticias TV | CL
 https://v2.tustreaming.cl/atacamanoticias/index.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://127.0.0.1",Enfoque Digital TV | CL
+#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Enfoque Digital TV | CL
 https://5eaccbab48461.streamlock.net:1936/8074/8074/playlist.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://127.0.0.1",ThemaTV | CL
+#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",ThemaTV | CL
 https://unlimited1-cl-isp.dps.live/thema/thema.smil/playlist.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://127.0.0.1",América TV Chile | CL
+#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",América TV Chile | CL
 https://v2.tustreaming.cl:/radioamericatv/index.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://127.0.0.1",VTV | CL
+#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",VTV | CL
 https://unlimited2-cl-isp.dps.live/vtv/vtv.smil/playlist.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://127.0.0.1",Canal 2 de San Antonio | CL
+#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Canal 2 de San Antonio | CL
 https://unlimited1-cl-isp.dps.live/canal2/canal2.smil/playlist.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://127.0.0.1",TVR | CL
+#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",TVR | CL
 https://unlimited1-cl-isp.dps.live/tvr/tvr.smil/playlist.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://127.0.0.1",UTV San Clemente | CL
+#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",UTV San Clemente | CL
 https://v2.tustreaming.cl/utv/index.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://127.0.0.1",Canal 21 Chillán | CL
+#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Canal 21 Chillán | CL
 https://tls-cl.cdnz.cl/canal21tv/live/playlist.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://127.0.0.1",ClickTv | CL
+#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",ClickTv | CL
 https://v2.tustreaming.cl/clicktv/index.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://127.0.0.1",Canal 9 Bío Bío TV | CL
+#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Canal 9 Bío Bío TV | CL
 https://unlimited1-cl-isp.dps.live/c9/c9.smil/playlist.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://127.0.0.1",Pucon TV | CL
+#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Pucon TV | CL
 https://unlimited1-cl-isp.dps.live/pucontv/pucontv.smil/playlist.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://127.0.0.1",T-Vinet | CL
+#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",T-Vinet | CL
 https://unlimited1-cl-isp.dps.live/inet2/inet2.smil/playlist.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://127.0.0.1",Decima TV | CL
+#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Decima TV | CL
 https://unlimited2-cl.isp.dps.live/decimatv/decimatv.smil/playlist.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://127.0.0.1",Canal 2 Quellon | CL
+#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Canal 2 Quellon | CL
 https://unlimited1-cl-isp.dps.live/tvquellon/tvquellon.smil/playlist.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://127.0.0.1",Chiloe Red 25 | CL
+#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Chiloe Red 25 | CL
 https://v2.tustreaming.cl/chiloered/index.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://127.0.0.1",Santa Maria TV | CL
+#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Santa Maria TV | CL
 https://unlimited1-cl-isp.dps.live/smtv/smtv.smil/playlist.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://127.0.0.1",Cooperativa | CL
+#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Cooperativa | CL
 https://unlimited1-cl-isp.dps.live/coopetv/coopetv.smil/playlist.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://127.0.0.1",TNE | CL
+#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",TNE | CL
 https://v2.tustreaming.cl/tnetv/index.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://127.0.0.1",NCTV | CL
+#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",NCTV | CL
 https://pantera1-100gb-cl-movistar.dps.live/nctv/nctv.smil/playlist.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://127.0.0.1",Canal ISB | CL
+#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Canal ISB | CL
 https://unlimited1-cl-isp.dps.live/isb/isb.smil/playlist.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://127.0.0.1",VClassicTV | CL
+#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",VClassicTV | CL
 https://5eaccbab48461.streamlock.net:1936/8112/8112/playlist.m3u8?PlaylistM3UCL
 
 # ============ Retro Toons ============
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/8z827yd/Logo-Retrotoons.jpg" group-title="Retro Toons",Retrotoons
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.ibb.co/8z827yd/Logo-Retrotoons.jpg",Retrotoons
 https://183.giatvcdn.com/giatv/giatv-Retrotoonstv/Retrotoonstv/playlist.m3u8
 # https://183.giatvcdn.com/ssh101/ssh101/retrotoons/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://serenotv.com/wp-content/uploads/2026/11/locomotion-90-127x150.jpg" group-title="Retro Toons",Locomotion 90
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://serenotv.com/wp-content/uploads/2026/11/locomotion-90-127x150.jpg",Locomotion 90
 https://serenotv.com/canal-locomotion-90.m3u8
 
-#EXTINF:-1 tvg-logo="https://serenotv.com/wp-content/uploads/2025/06/locomotion-150x150.jpg" group-title="Retro Toons",Locomotion
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://serenotv.com/wp-content/uploads/2025/06/locomotion-150x150.jpg",Locomotion
 https://serenotv.com/canal-locomotion.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/xQBQyJy/Logo-Locomotion-1.png" group-title="Retro Toons",Locomotion 24/7 HD
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.ibb.co/xQBQyJy/Logo-Locomotion-1.png",Locomotion 24/7 HD
 https://183.giatvcdn.com/giatvplayout7/giatv-210075/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/chkybmzX/Janimotion.png" group-title="Retro Toons",Janimotion
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.ibb.co/chkybmzX/Janimotion.png",Janimotion
 https://janimotion.com/hls/janimotion/index.m3u8
 
-#EXTINF:-1 tvg-logo="http://locomotiontv.com/locomotion/logo.png" group-title="Retro Toons",Locomotion HD
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/5OYccJH.png",Gogoplay TV
+https://183.giatvcdn.com/giatv/giatv-NEOGOGOPLAY/NEOGOGOPLAY/playlist.m3u8
+
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="http://locomotiontv.com/locomotion/logo.png",Locomotion HD
 http://146.19.49.197:81/live/loco_hi/index.m3u8
 
-#EXTINF:-1 tvg-logo="http://locomotiontv.com/locomotion/aztv_logo.png" group-title="Retro Toons",Anime XTV op2
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="http://locomotiontv.com/locomotion/aztv_logo.png",Anime XTV op2
 http://146.19.49.197:81/live/animextv_hi/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/spTSnzcp/Logo-Anime-Visi-n.png" group-title="Retro Toons",Anime Vision HD
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.ibb.co/spTSnzcp/Logo-Anime-Visi-n.png",Anime Vision HD
 https://daiconnect.com/live/hls/tvup/tvfy-animevision/.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/spTSnzcp/Logo-Anime-Visi-n.png" group-title="Retro Toons",Anime Vision Rakuten HD
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.ibb.co/spTSnzcp/Logo-Anime-Visi-n.png",Anime Vision Rakuten HD
 https://daiconnect.com/live/hls/tvup/rk-animevision/.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/TD1wyybD/Logo-Anime-Vision-Classics.png" group-title="Retro Toons",Anime Vision Classics HD
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.ibb.co/TD1wyybD/Logo-Anime-Vision-Classics.png",Anime Vision Classics HD
 https://daiconnect.com/live/hls/tvup/tvfy-animevisionclassics/.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/TD1wyybD/Logo-Anime-Vision-Classics.png" group-title="Retro Toons",Anime Vision Classics Rakuten HD
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.ibb.co/TD1wyybD/Logo-Anime-Vision-Classics.png",Anime Vision Classics Rakuten HD
 https://daiconnect.com/live/hls/tvup/rk-animevisionclassics/.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/zWkbw8qX/Logo-Canal-Buzz.png" group-title="Retro Toons",Canal Buzz HD
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.ibb.co/zWkbw8qX/Logo-Canal-Buzz.png",Canal Buzz HD
 https://183.giatvcdn.com/ssh101/ssh101/canalbuzz2026/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://gia.tv/streams/logo/208260.png?1796075659" group-title="Retro Toons",Taltal TV Animacion
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://gia.tv/streams/logo/208260.png?1796075659",Taltal TV Animacion
 # https://183.giatvcdn.com/giatv/giatv-TALTALTVANIMACION/TALTALTVANIMACION/chunks.m3u8
 https://183.giatvcdn.com/giatv/giatv-TALTALTVANIMACION/TALTALTVANIMACION/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://gia.tv/streams/logo/208260.png?1796075659" group-title="Retro Toons",Taltal TV Animacion 2
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://gia.tv/streams/logo/208260.png?1796075659",Taltal TV Animacion 2
 # https://183.giatvcdn.com/giatv/giatv-TALTALTVANIMACION2/TALTALTVANIMACION2/chunks.m3u8
 https://183.giatvcdn.com/giatv/giatv-TALTALTVANIMACION2/TALTALTVANIMACION2/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://gia.tv/streams/logo/208260.png?1796075659" group-title="Retro Toons",Taltal TV HD
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://gia.tv/streams/logo/208260.png?1796075659",Taltal TV HD
 https://183.giatvcdn.com/giatv/giatv-TALTALTVHD/TALTALTVHD/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://gia.tv/streams/pptv/210394.jpeg?1796248574" group-title="Retro Toons",City Pop Japones
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://gia.tv/streams/pptv/210394.jpeg?1796248574",City Pop Japones
 https://183.giatvcdn.com/giatvplayout7/giatv-210394/playlist.m3u8
 
-#EXTINF:-1 tvg-name="MAX Anime" tvg-logo="https://i.imgur.com/Oj3hEBh.jpeg" group-title="Retro Toons", MAX Anime
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/Oj3hEBh.jpeg" tvg-name="MAX Anime", MAX Anime
 https://cdnlive.klicgo.net/maxanime/live/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/HQZQyWt.png" group-title="Retro Toons",ADN TV Plus FR
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://can-live.com/pictures/adn_tv_1780314204.png",ADN TV Plus FR
 https://d3b73b34o7cvkq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gz2sgqzp076kf/adn.m3u8
 
-#EXTINF:-1 tvg-logo="https://imgur.com/lX64Y6G.png" group-title="Retro Toons",Jetix Pl
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://imgur.com/lX64Y6G.png",Jetix Pl
 https://183.giatvcdn.com/giatvplayout7/giatv-211388/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://imgur.com/lX64Y6G.png" group-title="Retro Toons",Jetix Latino
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://imgur.com/lX64Y6G.png",Jetix Latino
 https://183.giatvcdn.com/giatv/giatv-MYJETIXRETRO/MYJETIXRETRO/chunks.m3u8
 
-#EXTINF:-1 tvg-logo="https://imgur.com/W6Zt5mM.png" group-title="Retro Toons",Fox Kids BZ
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://imgur.com/W6Zt5mM.png",Fox Kids BZ
 https://stmv2.srvif.com/emlsilva/emlsilva/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://imgur.com/W6Zt5mM.png" group-title="Retro Toons",Fox Kids Pl
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://imgur.com/W6Zt5mM.png",Fox Kids Pl
 https://183.giatvcdn.com/giatvplayout7/giatv-211400/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/XxmHswJQ/FOX-Kids-logo-svg.png" group-title="Retro Toons",Fox Kids 2 Latino
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.ibb.co/XxmHswJQ/FOX-Kids-logo-svg.png",Fox Kids 2 Latino
 https://183.giatvcdn.com/ssh101/ssh101/foxkids2/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://cncity.live/assets/logo.png" group-title="Retro Toons",CN City
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://cncity.live/assets/logo.png",CN City
 https://envivo.cncity.live/hls/envivo.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/RUuoMlL.png" group-title="Retro Toons",Canal LMS HD
+#EXTINF:-1 tvg-name="Cartoon Cartoons" tvg-logo="https://can-live.com/pictures/cartoon-cartoons_1795478416.jpg" group-title="Retro Toons", Cartoon Cartoons
+https://cartooncartoons.thatsoretro.com/hls/stream.m3u8
+
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/RUuoMlL.png",Canal LMS HD
 https://183.giatvcdn.com/ssh101/ssh101/canallms/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/RUuoMlL.png" group-title="Retro Toons",Canal LMS SD op2
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/RUuoMlL.png",Canal LMS SD op2
 https://183.giatvcdn.com/ssh101/ssh101/canalvariado4/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/rGcqpm4Z/Delmi.png" group-title="Retro Toons",Delmi HD
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.ibb.co/rGcqpm4Z/Delmi.png",Delmi HD
 https://183.giatvcdn.com/giatvplayout7/giatv-209474/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Jwj0w8hH/Delmi-TV.png" group-title="Retro Toons",Delmi TV HD
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.ibb.co/Jwj0w8hH/Delmi-TV.png",Delmi TV HD
 https://183.giatvcdn.com/giatvplayout7/giatv-210634/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/FL5hwK9w/Delmi-Galicia.png" group-title="Retro Toons",Delmi Galicia HD
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.ibb.co/FL5hwK9w/Delmi-Galicia.png",Delmi Galicia HD
 https://183.giatvcdn.com/giatvplayout7/giatv-210596/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://www.chiletvapp.com/panel/uploads/mobile_6af63ca656f12.png" group-title="Retro Toons",ENT Classic HD
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://www.chiletvapp.com/panel/uploads/mobile_6af63ca656f12.png",ENT Classic HD
 https://cdn.40mediagroup.com/live/c7eds/ENT_Classics/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-logo="https://xtrematv.com/wp-content/uploads/2023/05/LOGO-2023-XT-chico.png" group-title="Retro Toons",Xtrema TV Cartoons
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://xtrematv.com/wp-content/uploads/2023/05/LOGO-2023-XT-chico.png",Xtrema TV Cartoons
 https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8
 # https://stmv3.voxtvhd.com.br/xtremaretrocartoons/xtremaretrocartoons/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/947_EnerGeek.png" group-title="Retro Toons",EnerGeek Retro
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://cdn.m3u.cl/logo/947_EnerGeek.png",EnerGeek Retro
 https://cl-2.backend.energeek.cl/bkp/egretroweb/index.m3u8?token=W3bEnerG33k2026
 #https://cl-2.backend.energeek.cl/bkp/egretroweb/index.m3u8?token=D3m0M3UCLWeb
 
-#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/947_EnerGeek.png" group-title="Retro Toons",EnerGeek Retro op2
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://cdn.m3u.cl/logo/947_EnerGeek.png",EnerGeek Retro op2
 https://cl-2.backend.energeek.cl/bkp/egretro/mobile/index.m3u8?token=W3bEnerG33k2026
 
-#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1112_EnerGeek_FAN.png" group-title="Retro Toons",EnerGeek FAN
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://cdn.m3u.cl/logo/1112_EnerGeek_FAN.png",EnerGeek FAN
 https://cl-2.backend.energeek.cl/bkp/egfanweb/index.m3u8?token=D3m0M3UCLWeb
 
-#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1266_EnerGeek_Radio.png" group-title="Retro Toons",EnerGeek Radio
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://cdn.m3u.cl/logo/1266_EnerGeek_Radio.png",EnerGeek Radio
 https://cl-2.backend.energeek.cl/bkp/egradioweb/index.m3u8?token=D3m0M3UCLWeb
 #https://cl-2.backend.energeek.cl/bkp/egradioweb/index.m3u8?token=W3bEnerG33k2026
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/bHoFrHs.png" group-title="Retro Toons",El Magic
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/bHoFrHs.png",El Magic
 https://kali.vdopanel.com:3957/stream/play.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/k8hx0C6.png" group-title="Retro Toons",Magic Kids
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/k8hx0C6.png",Magic Kids
 https://kiiroilabs.ddns.net/magickids/stream/stream.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/aSJxuYm.png" group-title="Retro Toons",Magic Kids Ar
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/aSJxuYm.png",Magic Kids Ar
 https://183.giatvcdn.com/giatv/giatv-magicplus/magicplus/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/qFndbzN.png" group-title="Retro Toons",Retro Mágico
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/qFndbzN.png",Retro Mágico
 https://183.giatvcdn.com/ssh101/ssh101/retromagicocnl/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/qFndbzN.png" group-title="Retro Toons",Retro Mágico op2
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/qFndbzN.png",Retro Mágico op2
 https://183.giatvcdn.com/giatv/giatv-retromagicochnl/retromagicochnl/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/sI2lUuY.png" group-title="Retro Toons",Tigueritos TV
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/sI2lUuY.png",Tigueritos TV
 https://ss2.tvrdomi.com:1936/tigueritostv/tigueritostv/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/52_Dreiko_TV.png" group-title="Retro Toons",Dreiko TV
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://cdn.m3u.cl/logo/52_Dreiko_TV.png",Dreiko TV
 https://cloudvideo.servers10.com:8081/8020/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/52_Dreiko_TV.png" group-title="Retro Toons",Dreiko TV op2
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://cdn.m3u.cl/logo/52_Dreiko_TV.png",Dreiko TV op2
 https://cloudvideo.servers10.com:8081/8020/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg" group-title="Retro Toons",Totoro HD
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Totoro HD
 https://183.giatvcdn.com/ssh101/ssh101/totorohd/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/5OYccJH.png" group-title="Retro Toons",Gogoplay TV
-https://183.giatvcdn.com/giatv/giatv-NEOGOGOPLAY/NEOGOGOPLAY/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/9crh886.png" group-title="Retro Toons",Retro TV Online
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/9crh886.png",Retro TV Online
 https://stream.enlineatv.net/hls/retrotv/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://imgur.com/KFEXk4c.png" group-title="Retro Toons",Sumaq TV
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://imgur.com/KFEXk4c.png",Sumaq TV
 https://183.giatvcdn.com/ssh101/ssh101/makins/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/pBZrJ3MJ/Logo-Primired.png" group-title="Retro Toons",Primired HD
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.ibb.co/pBZrJ3MJ/Logo-Primired.png",Primired HD
 https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/playlist.m3u8
 
 #https://gia.tv/watchssh101.php?pvod=209474
-#EXTINF:-1 tvg-logo="https://gia.tv/streams/pvod/209474.png?1795047860" group-title="Retro Toons",Teleanimemania España VOD
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://gia.tv/streams/pvod/209474.png?1795047860",Teleanimemania España VOD
 https://183.giatvcdn.com/giatvplayout/giatvvod/giatv/movies/pvod/209474/Sherlock_Holmes_1x01_Las_cuatro_firmas___Castellano_y_Galego.mp4/playlist.m3u8
 
 #https://gia.tv/watchssh101.php?pptv=211565
-#EXTINF:-1 tvg-logo="https://gia.tv/streams/pptv/211565.png?1795048119" group-title="Retro Toons",TV Grupo Medios Mendoza Anime
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://gia.tv/streams/pptv/211565.png?1795048119",TV Grupo Medios Mendoza Anime
 https://183.giatvcdn.com/giatvplayout7/giatv-211565/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3945-294x165-FFFFFF.jpg" group-title="Retro Toons",Tele Más
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3945-294x165-FFFFFF.jpg",Tele Más
 https://acceso.mediosdecostarica.com:3192/hybrid/play.m3u8
 
-#EXTINF:-1 tvg-logo="https://duckduckgo.com/i/a070cd75afadad24.png" group-title="Retro Toons",TVS
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://duckduckgo.com/i/a070cd75afadad24.png",TVS
 https://vcp10.myplaytv.com/tvs/tvs/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/jdnHci0.png" group-title="Retro Toons",TVS Retro
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/jdnHci0.png",TVS Retro
 https://cdn.streamhispanatv.net:3531/live/tvsretrogtlive.m3u8
 
-#EXTINF:-1 tvg-logo="https://ssh101.com/img/tvwxfxxgo.jpg" group-title="Retro Toons",Wepa tv
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://ssh101.com/img/tvwxfxxgo.jpg",Wepa tv
 https://183.giatvcdn.com/ssh101/ssh101/tvwxfxxgo/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.pinimg.com/736x/2d/fa/25/2dfa25f5d2e4d5c19886a3a263706317.jpg" group-title="Retro Toons",LAMIL35 TV
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.pinimg.com/736x/2d/fa/25/2dfa25f5d2e4d5c19886a3a263706317.jpg",LAMIL35 TV
 https://vtm2.msinteractiva.com/lamil35/lamil35/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/b22f37_7e1ad23da568470192dd27b54b845681%7Emv2.jpg" group-title="Retro Toons",Zyoon TV
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://static.wixstatic.com/media/b22f37_7e1ad23da568470192dd27b54b845681%7Emv2.jpg",Zyoon TV
 https://183.giatvcdn.com/giatv/giatv-ZYOONTV/ZYOONTV/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/sDTp6BD.png" group-title="Retro Toons",RetroX TV
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/sDTp6BD.png",RetroX TV
 https://183.giatvcdn.com/giatvplayout7/giatv-209163/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/sDTp6BD.png" group-title="Retro Toons",RetroX TV Plus
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/sDTp6BD.png",RetroX TV Plus
 https://stream-retroxtv.site/w/QNibZ7nyJCWBSqNgme03EG4r.m3u8
 
-#EXTINF:-1 tvg-logo="https://imgur.com/bdXY34n.png" group-title="Retro Toons",TV Retro Palmares
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://imgur.com/bdXY34n.png",TV Retro Palmares
 https://183.giatvcdn.com/ssh101/ssh101/tvretropalmares/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="http://teleclasica.com/wp-content/uploads/2025/01/OTHER.png" group-title="Retro Toons",Tele Clásica
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="http://teleclasica.com/wp-content/uploads/2025/01/OTHER.png",Tele Clásica
 https://vtm1.msinteractiva.com/teleclasica/teleclasica/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="http://teleclasica.com/wp-content/uploads/2025/01/OTHER.png" group-title="Retro Toons",Tele Clásica op2
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="http://teleclasica.com/wp-content/uploads/2025/01/OTHER.png",Tele Clásica op2
 https://183.giatvcdn.com/ssh101/ssh101/teleclasik/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://www.mi-television.com/img/logocumplea%C3%B1os.png" group-title="Retro Toons",Mi Televisión Clásica
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://www.mi-television.com/img/logocumplea%C3%B1os.png",Mi Televisión Clásica
 https://mitv.getstreamhosting.com:1936/live/live/playlist.m3u8
 # https://mitv.getstreamhosting.com:1936/live/ngrp:live_all/chunklist_w1986683452_b2202794.m3u8
 
 # https://www.vivalivetv.com/channel/best-clasicos-tv
-#EXTINF:-1 tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3896-294x165-FFFFFF.jpg" group-title="Retro Toons",Best Clasicos TV
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3896-294x165-FFFFFF.jpg",Best Clasicos TV
 https://acceso.mediosdecostarica.com:3873/hybrid/play.m3u8
 
-#EXTINF:-1 tvg-logo="https://image.winudf.com/v2/image1/Y29tLnByb2RzaXMucGFudGFsbGFjbGFzaWNhX3NjcmVlbl8wXzE2NzE4MjM4NzRfMDgy/screen-0.jpg?fakeurl=1&type=.jpg" group-title="Retro Toons",Pantalla Clásica
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://image.winudf.com/v2/image1/Y29tLnByb2RzaXMucGFudGFsbGFjbGFzaWNhX3NjcmVlbl8wXzE2NzE4MjM4NzRfMDgy/screen-0.jpg?fakeurl=1&type=.jpg",Pantalla Clásica
 https://183.giatvcdn.com/ssh101/ssh101/pantallaclasics/playlist.m3u8
 
-#EXTINF:-1 tvg-name="GMM Terror" tvg-logo="https://gia.tv/streams/pptv/210370.png?1796248591" group-title="Retro Toons", GMM Terror
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://gia.tv/streams/pptv/210370.png?1796248591" tvg-name="GMM Terror", GMM Terror
 https://183.giatvcdn.com/giatvplayout7/giatv-210370/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://www.m3u.cl/logo/21_Retro_Music_Television.png" group-title="Retro Toons",Retro Music Television
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://www.m3u.cl/logo/21_Retro_Music_Television.png",Retro Music Television
 http://stream.mediawork.cz/retrotv/smil:retrotv2.smil/playlist.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/1765_Retromusica_Television.png" group-title="Retro Toons",Retromusica Television
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://cdn.m3u.cl/logo/1765_Retromusica_Television.png",Retromusica Television
 https://vdochile.com:3864/stream/play.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/v93TP0W.jpg" group-title="Retro Toons",Retro Plus TV - Musica
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/v93TP0W.jpg",Retro Plus TV - Musica
 https://srt01.logicahost.com.br/senal1/index.m3u8
 # https://video06.logicahost.com.br/aretroplustv01/aretroplustv01/playlist.m3u8
 # https://video06.logicahost.com.br/aretroplustv01/aretroplustv01/main_stream.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/v93TP0W.jpg" group-title="Retro Toons",Retro Plus TV Señal 2 - Musica
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/v93TP0W.jpg",Retro Plus TV Señal 2 - Musica
 https://srt01.logicahost.com.br/senal2/index.m3u8
 # https://video06.logicahost.com.br/aretroplustv02/aretroplustv02/playlist.m3u8
 # https://video06.logicahost.com.br/aretroplustv02/aretroplustv02/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/v93TP0W.jpg" group-title="Retro Toons",Retro Plus TV Señal 3 - Cine
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/v93TP0W.jpg",Retro Plus TV Señal 3 - Cine
 https://srt01.logicahost.com.br/senal3/index.m3u8
 # https://video06.logicahost.com.br/aretroplustv03/aretroplustv03/playlist.m3u8
 # https://video06.logicahost.com.br/aretroplustv03/aretroplustv03/main_stream.m3u8
 
-#EXTINF:-1 tvg-logo="https://ssh101.com/img/simptestnews.jpg" group-title="Retro Toons",Los Simpsons 24/7
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://ssh101.com/img/simptestnews.jpg",Los Simpsons 24/7
 https://183.giatvcdn.com/ssh101/ssh101/simptestnews/playlist.m3u8
 
-#EXTINF:-1 tvg-name="Dodo Tv" tvg-logo="https://www.chiletvapp.com/admin/uploads/mobile_69d30a4bb93e8.jpg" group-title="Retro Toons", Dodo Tv
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://www.chiletvapp.com/admin/uploads/mobile_69d30a4bb93e8.jpg" tvg-name="Dodo Tv", Dodo Tv
 https://cloud5.streaminglivehd.com:3651/hybrid/play.m3u8?ChileTv
 
-#EXTINF:-1 tvg-logo="https://gia.tv/streams/logo/209173.jpg?1796085257" group-title="Retro Toons",Dragon Ball 24/7
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://gia.tv/streams/logo/209173.jpg?1796085257",Dragon Ball 24/7
 # https://183.giatvcdn.com/giatv/giatv-dball/dball/chunks.m3u8
 https://183.giatvcdn.com/giatv/giatv-dball/dball/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://ssh101.com/img/dbsuperlat.jpg" group-title="Retro Toons",Dragon Ball Super Latino 24/7
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://ssh101.com/img/dbsuperlat.jpg",Dragon Ball Super Latino 24/7
 https://183.giatvcdn.com/ssh101/ssh101/dbsuperlat/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://gia.tv/streams/pptv/210703.jpg" group-title="Retro Toons",X Men - 24/7
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://gia.tv/streams/pptv/210703.jpg",X Men - 24/7
 https://183.giatvcdn.com/giatvplayout7/giatv-210703/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://gia.tv/streams/pptv/210702.jpg?1758864551" group-title="Retro Toons",El Hombre Araña - 24/7
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://gia.tv/streams/pptv/210702.jpg?1758864551",El Hombre Araña - 24/7
 https://183.giatvcdn.com/giatvplayout7/giatv-210702/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://www.chiletvapp.com/panel/uploads/tv_6a8277aeb3765.jpg" group-title="Retro Toons",El Chavo Animado 24/7
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://www.chiletvapp.com/panel/uploads/tv_6a8277aeb3765.jpg",El Chavo Animado 24/7
 https://hls.chiletvapp.com/elchavo/stream.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/BvZhr5pW/cla.jpg" group-title="Retro Toons",Clásicos Animados 24/7
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.postimg.cc/BvZhr5pW/cla.jpg",Clásicos Animados 24/7
 https://183.giatvcdn.com/giatvplayout7/giatv-209599/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/OAdWgww.png" group-title="Retro Toons",La Pantera Rosa 24/7
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/OAdWgww.png",La Pantera Rosa 24/7
 https://linear-1069.frequency.stream/mt/plex/1069/hls/master/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://imgur.com/AMOcgQg.jpg" group-title="Retro Toons",Los Pitufos TV 24/7
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://imgur.com/AMOcgQg.jpg",Los Pitufos TV 24/7
 https://imps-smrfs.otteravision.com/imps/smrfs/smrfs.m3u8
 
-#EXTINF:-1 tvg-logo="https://gia.tv/streams/pptv/210932.jpg?1796249237" group-title="Retro Toons",Cinderella Boy 24/7
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://gia.tv/streams/pptv/210932.jpg?1796249237",Cinderella Boy 24/7
 https://183.giatvcdn.com/giatvplayout7/giatv-210932/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://gia.tv/streams/pptv/210858.png?1795043759" group-title="Retro Toons",Cuentos de la Cripta 24/7
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://gia.tv/streams/pptv/210858.png?1795043759",Cuentos de la Cripta 24/7
 https://183.giatvcdn.com/giatvplayout7/giatv-210858/playlist.m3u8
 
 # ============ Radios Chilenas ============
 
-#EXTINF:-1 tvg-logo="" group-title="Radios Chilenas", Radio Nuevo Mundo (88.9 FM Ovalle)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="", Radio Nuevo Mundo (88.9 FM Ovalle)
 http://190.82.105.90:8012/stream/1/
 
-#EXTINF:-1 tvg-logo="" group-title="Radios Chilenas", Radio Bio Bio Valdivia (88.9 FM Valdivia)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="", Radio Bio Bio Valdivia (88.9 FM Valdivia)
 https://unlimited3-cl.dps.live/biobiovaldivia/aac/icecast.audio
 
-#EXTINF:-1 tvg-logo="" group-title="Radios Chilenas", Agricultura (92.1 FM)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="", Agricultura (92.1 FM)
 http://unlimited3-cl.dps.live/agricultura/aac/icecast.audio
 
-#EXTINF:-1 tvg-logo="" group-title="Radios Chilenas", La Clave (92.9 FM)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="", La Clave (92.9 FM)
 http://tunein.digitalproserver.com/laclavebb.aac
 
-#EXTINF:-1 tvg-logo="" group-title="Radios Chilenas", Universo (93.7 FM)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="", Universo (93.7 FM)
 http://unlimited3-cl.dps.live/universo/mp3/icecast.audio
 
-#EXTINF:-1 tvg-logo="" group-title="Radios Chilenas", Radio Bio Bio Valparaiso (96.7 FM Valparaiso)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="", Radio Bio Bio Valparaiso (96.7 FM Valparaiso)
 https://unlimited3-cl.dps.live/biobiovalparaiso/aac/icecast.audio
 
-#EXTINF:-1 tvg-logo="" group-title="Radios Chilenas", Radio Bio Bio Puerto Montt (94.9 Puerto Montt)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="", Radio Bio Bio Puerto Montt (94.9 Puerto Montt)
 https://unlimited3-cl.dps.live/biobiopuertomontt/aac/icecast.audio
 
-#EXTINF:-1 tvg-logo="" group-title="Radios Chilenas", Beethoven (96.5 FM)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="", Beethoven (96.5 FM)
 http://unlimited3-cl.dps.live/beethovenfm/go/audio/now/livestream1.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title="Radios Chilenas", Radio Bio Bio Concepcion (98.1 FM Concepcion)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="", Radio Bio Bio Concepcion (98.1 FM Concepcion)
 https://unlimited3-cl.dps.live/biobioconcepcion/aac/icecast.audio
 
-#EXTINF:-1 tvg-logo="" group-title="Radios Chilenas", Radio Bio Bio Santiago (99.7 FM)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="", Radio Bio Bio Santiago (99.7 FM)
 http://unlimited11-cl.dps.live/biobiosantiago/aac/icecast.audio
 
-#EXTINF:-1 tvg-logo="" group-title="Radios Chilenas", Paula FM (100.5 FM)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="", Paula FM (100.5 FM)
 http://unlimited1-us.dps.live/radiopaula/go/audio/now/livestream1.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title="Radios Chilenas", Radio Las Nieves (102.9 FM Puerto Aysen)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="", Radio Las Nieves (102.9 FM Puerto Aysen)
 http://audio2.tustreaming.cl:8044/stream
 
-#EXTINF:-1 tvg-logo="" group-title="Radios Chilenas", Radio Bio Bio Osorno (106.5 FM Osorno)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="", Radio Bio Bio Osorno (106.5 FM Osorno)
 https://unlimited3-cl.dps.live/biobioosorno/aac/icecast.audio
 
-#EXTINF:-1 tvg-logo="" group-title="Radios Chilenas", Cooperativa (106.7 FM)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="", Cooperativa (106.7 FM)
 http://unlimited3-cl.dps.live/cooperativafm/aac/icecast.audio
 
-#EXTINF:-1 tvg-logo="" group-title="Radios Chilenas", Radio Galaxia (Online)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="", Radio Galaxia (Online)
 http://sscl.denialstream.com:8830/;stream/1.mp3
 
-#EXTINF:-1 tvg-logo="" group-title="Radios Chilenas", Nuevo Mundo (930 AM)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="", Nuevo Mundo (930 AM)
 http://190.82.105.90:8012/;
 
-#EXTINF:-1 tvg-logo="" group-title="Radios Chilenas", Punto Siete (Valparaiso)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="", Punto Siete (Valparaiso)
 http://unlimited3-cl.dps.live/p7valparaiso/aac/icecast.audio
 
-#EXTINF:-1 tvg-logo="" group-title="Radios Chilenas", Mi Radio (La Serena)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="", Mi Radio (La Serena)
 http://s6.jcwebnew.com:9020/stream
 
 # ============ Radios Chilenas con Video ============
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/TeOq7Om.jpg" group-title="Radios Chilenas con Video", Futuro TV | SD
+#EXTINF:-1 group-title="Radios Chilenas con Video" tvg-logo="https://i.imgur.com/TeOq7Om.jpg", Futuro TV | SD
 http://unlimited6-cl.dps.live/futurotv/futurotv.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://www.m3u.cl/logo/389_Radio_Fantasia_TV.png" group-title="Radios Chilenas con Video",Radio Fantasia TV | CL
+#EXTINF:-1 group-title="Radios Chilenas con Video" tvg-logo="https://www.m3u.cl/logo/389_Radio_Fantasia_TV.png",Radio Fantasia TV | CL
 https://v2.tustreaming.cl/fantasiatv/index.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 tvg-logo="https://www.m3u.cl/logo/423_Radio_Agricultura.png" group-title="Radios Chilenas con Video",Radio Agricultura | CL
+#EXTINF:-1 group-title="Radios Chilenas con Video" tvg-logo="https://www.m3u.cl/logo/423_Radio_Agricultura.png",Radio Agricultura | CL
 https://unlimited6-cl.dps.live/921tv/921tv.smil/playlist.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 tvg-logo="https://127.0.0.1" group-title="Radios Chilenas con Video",Teleangol Radio | CL
+#EXTINF:-1 group-title="Radios Chilenas con Video" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Teleangol Radio | CL
 https://pantera1-100gb-cl-movistar.dps.live/teleangol/teleangol.smil/playlist.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 tvg-logo="https://127.0.0.1" group-title="Radios Chilenas con Video",Soberania Radio | CL
+#EXTINF:-1 group-title="Radios Chilenas con Video" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Soberania Radio | CL
 https://tls-cl.cdnz.cl/radiosoberania/live/playlist.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 tvg-logo="https://127.0.0.1" group-title="Radios Chilenas con Video",Patagonia Radio TV | CL
+#EXTINF:-1 group-title="Radios Chilenas con Video" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Patagonia Radio TV | CL
 https://video01.logicahost.com.br/grupomedia/grupomedia/playlist.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 tvg-logo="https://127.0.0.1" group-title="Radios Chilenas con Video",Radio Ancoa TV | CL
+#EXTINF:-1 group-title="Radios Chilenas con Video" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Radio Ancoa TV | CL
 https://v2.tustreaming.cl/radioancoatv/index.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 tvg-logo="https://127.0.0.1" group-title="Radios Chilenas con Video",AE Radio | CL
+#EXTINF:-1 group-title="Radios Chilenas con Video" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",AE Radio | CL
 https://tls-cl.cdnz.cl/aeradio/live/playlist.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 tvg-logo="https://127.0.0.1" group-title="Radios Chilenas con Video",Radio Agricultura | CL
+#EXTINF:-1 group-title="Radios Chilenas con Video" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Radio Agricultura | CL
 http://unlimited1-cl-isp.dps.live/921tv/921tv.smil/playlist.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 tvg-logo="https://127.0.0.1" group-title="Radios Chilenas con Video",Radio Vida Curico | CL
+#EXTINF:-1 group-title="Radios Chilenas con Video" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Radio Vida Curico | CL
 https://v2.tustreaming.cl/radiovidacurico/rewind-999999.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/LSRwNhH.png" group-title="Radios Chilenas con Video",Pudahuel | SD | Providencia
+#EXTINF:-1 group-title="Radios Chilenas con Video" tvg-logo="https://i.imgur.com/LSRwNhH.png",Pudahuel | SD | Providencia
 https://unlimited6-cl.dps.live/pudahueltv/pudahueltv.smil/pudahueltv/livestream3/chunks.m3u8
 
-#EXTINF:-1 tvg-logo="https://127.0.0.1" group-title="Radios Chilenas con Video",Pudahuel FM | CL
+#EXTINF:-1 group-title="Radios Chilenas con Video" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Pudahuel FM | CL
 https://unlimited2-cl-isp.dps.live/pudahueltv/pudahueltv.smil/playlist.m3u8?PlaylistM3UCL
 
 # ============ Radios Internacionales ============
 
-#EXTINF:-1 tvg-logo="" group-title="Radios Internacionales", SBS Pop Asia
+#EXTINF:-1 group-title="Radios Internacionales" tvg-logo="", SBS Pop Asia
 https://sbs-ice.streamguys1.com/sbs-popasia-sbs-web
 
-#EXTINF:-1 tvg-logo="" group-title="Radios Internacionales", Anison FM
+#EXTINF:-1 group-title="Radios Internacionales" tvg-logo="", Anison FM
 http://pool.anison.fm:9000/AniSonFM(320)
 
-#EXTINF:-1 tvg-logo="" group-title="Radios Internacionales", JapanNext Radio
+#EXTINF:-1 group-title="Radios Internacionales" tvg-logo="", JapanNext Radio
 http://perseus.shoutca.st:8803/stream
 
-#EXTINF:-1 tvg-logo="" group-title="Radios Internacionales", Los 40 (España)
+#EXTINF:-1 group-title="Radios Internacionales" tvg-logo="", Los 40 (España)
 http://20043.live.streamtheworld.com/LOS40_SC
 
-#EXTINF:-1 tvg-logo="" group-title="Radios Internacionales", Super Tokio Radio
+#EXTINF:-1 group-title="Radios Internacionales" tvg-logo="", Super Tokio Radio
 http://streamer.radio.co/s83eb8ff39/listen
 
-#EXTINF:-1 tvg-logo="" group-title="Radios Internacionales", Anime Nexus (Mexico)
+#EXTINF:-1 group-title="Radios Internacionales" tvg-logo="", Anime Nexus (Mexico)
 http://radio.animenexus.mx:8000/animenexus
 
-#EXTINF:-1 tvg-logo="" group-title="Radios Internacionales", Pop Radio (Argentina)
+#EXTINF:-1 group-title="Radios Internacionales" tvg-logo="", Pop Radio (Argentina)
 http://popradio.stweb.tv:1935/popradio/live/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title="Radios Internacionales", Antena 1 (Brasil)
+#EXTINF:-1 group-title="Radios Internacionales" tvg-logo="", Antena 1 (Brasil)
 https://antenaone.crossradio.com.br/stream/1
 
 # ============ Radios Internacionales con Video ============
 
-#EXTINF:-1 tvg-logo="" group-title="Radios Internacionales con Video", Radio Delta International 
+#EXTINF:-1 group-title="Radios Internacionales con Video" tvg-logo="", Radio Delta International 
 https://w1.mediastreaming.it/deltainternational/livestream/chunklist_w1146403839.m3u8
 
 # ============ Canales de Musica ============
 
-#EXTINF:-1 tvg-logo="https://retrovisionmia.com/assets/retrovision-logo-BHToA3lv.png" group-title="Canales de Musica",Retro vision TV (720p)
+#EXTINF:-1 group-title="Canales de Musica" tvg-logo="https://retrovisionmia.com/assets/retrovision-logo-BHToA3lv.png",Retro vision TV (720p)
 https://5790d294af2dc.streamlock.net/retrovision/retrovision/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/xZSz9Yt.png" group-title="Canales de Musica", Retro TV Music| SD
+#EXTINF:-1 group-title="Canales de Musica" tvg-logo="https://i.imgur.com/xZSz9Yt.png", Retro TV Music| SD
 http://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/r0tuG2r.jpg" group-title="Canales de Musica", OCKO | SD
+#EXTINF:-1 group-title="Canales de Musica" tvg-logo="https://i.imgur.com/r0tuG2r.jpg", OCKO | SD
 https://ocko-live-dash.ssl.cdn.cra.cz/cra_live2/ocko.stream.1.smil/master.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/r0tuG2r.jpg" group-title="Canales de Musica", Ocko Star | SD
+#EXTINF:-1 group-title="Canales de Musica" tvg-logo="https://i.imgur.com/r0tuG2r.jpg", Ocko Star | SD
 http://ocko-live.ssl.cdn.cra.cz/channels/ocko_gold/playlist/cze/live_hq.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/r0tuG2r.jpg" group-title="Canales de Musica", Ocko Expres | SD
+#EXTINF:-1 group-title="Canales de Musica" tvg-logo="https://i.imgur.com/r0tuG2r.jpg", Ocko Expres | SD
 http://ocko-live.ssl.cdn.cra.cz/channels/ocko_expres/playlist/cze/live_hq.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/ymqDUXV.jpg" group-title="Canales de Musica", Radio Piterpan TV | HD
+#EXTINF:-1 group-title="Canales de Musica" tvg-logo="https://i.imgur.com/ymqDUXV.jpg", Radio Piterpan TV | HD
 https://58d921499d3d3.streamlock.net/RadioPiterpanTV/livestream/chunklist_w197826966.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/C8YNW12.png" group-title="Canales de Musica", Radio Bella & Monella TV | HD
+#EXTINF:-1 group-title="Canales de Musica" tvg-logo="https://i.imgur.com/C8YNW12.png", Radio Bella & Monella TV | HD
 https://58d921499d3d3.streamlock.net/RadioBelllaemonellaTV/livestream/chunklist_w1052766946.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/GauQ7G6.png" group-title="Canales de Musica", Radio Birikina TV | HD
+#EXTINF:-1 group-title="Canales de Musica" tvg-logo="https://i.imgur.com/GauQ7G6.png", Radio Birikina TV | HD
 https://56b50ada2d659.streamlock.net/RadioBirikinaTV/livestream/chunklist_w130186106.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/k148m11.jpg" group-title="Canales de Musica", Radio Sorriso TV | HD
+#EXTINF:-1 group-title="Canales de Musica" tvg-logo="https://i.imgur.com/k148m11.jpg", Radio Sorriso TV | HD
 https://56b50ada2d659.streamlock.net/RadioSorrrisoTV/livestream/chunklist_w800169359.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/0d9OjHQ.jpg" group-title="Canales de Musica", Company TV | HD
+#EXTINF:-1 group-title="Canales de Musica" tvg-logo="https://i.imgur.com/0d9OjHQ.jpg", Company TV | HD
 https://5929b138b139d.streamlock.net/CompanyTV/smil:CompanyTV.smil/master.m3u8
 
-#EXTINF:-1 tvg-logo="https://127.0.0.1" group-title="Canales de Musica",Vintage Music | CR
+#EXTINF:-1 group-title="Canales de Musica" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Vintage Music | CR
 https://59ef525c24caa.streamlock.net/vmtv/tvvintage/playlist.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 tvg-logo="https://www.m3u.cl/logo/796_Euro_Indie_Music.png" group-title="Canales de Musica",Euro Indie Music | GB
+#EXTINF:-1 group-title="Canales de Musica" tvg-logo="https://www.m3u.cl/logo/796_Euro_Indie_Music.png",Euro Indie Music | GB
 http://178.33.224.197:1935/euroindiemusic/euroindiemusic/playlist.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 tvg-logo="https://www.m3u.cl/logo/21_Retro_Music_Television.png" group-title="Canales de Musica",Retro Music Television | CZ
+#EXTINF:-1 group-title="Canales de Musica" tvg-logo="https://www.m3u.cl/logo/21_Retro_Music_Television.png",Retro Music Television | CZ
 http://stream.mediawork.cz/retrotv/smil:retrotv2.smil/playlist.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 tvg-logo="https://www.m3u.cl/logo/904_Latin_Zone_TV.png" group-title="Canales de Musica",Latin Zone TV | US
+#EXTINF:-1 group-title="Canales de Musica" tvg-logo="https://www.m3u.cl/logo/904_Latin_Zone_TV.png",Latin Zone TV | US
 https://cdn.streamingcpanel.com:3784/live/latinzonetvlive.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 tvg-logo="https://127.0.0.1" group-title="Canales de Musica",Canal VM Latino | CR
+#EXTINF:-1 group-title="Canales de Musica" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Canal VM Latino | CR
 https://59ef525c24caa.streamlock.net/vmtv/vmlatino/playlist.m3u8?PlaylistM3UCL
 
 # ============ Videos de Musica ============
 
-#EXTINF:-1 tvg-logo="http://www.kodinerds.net/index.php?.m3u8/Attachment/9910-Music-Video-Mix-png/?thumbnail=1" group-title="Video Musica",Yearmix 2013
+#EXTINF:-1 group-title="Video Musica" tvg-logo="http://www.kodinerds.net/index.php?.m3u8/Attachment/9910-Music-Video-Mix-png/?thumbnail=1",Yearmix 2013
 https://ia801409.us.archive.org/35/items/DJPanduroVideoYearmix2013/DJ%20Panduro%20-%20Video%20Yearmix%202013.mp4
 
-#EXTINF:-1 tvg-logo="http://www.kodinerds.net/index.php?.m3u8/Attachment/9910-Music-Video-Mix-png/?thumbnail=1" group-title="Video Musica",Yearmix 2014
+#EXTINF:-1 group-title="Video Musica" tvg-logo="http://www.kodinerds.net/index.php?.m3u8/Attachment/9910-Music-Video-Mix-png/?thumbnail=1",Yearmix 2014
 https://ia800501.us.archive.org/34/items/DJPanduroVideoYearmix2014/DJ%20Panduro%20-%20Video%20Yearmix%202014%20%28HD%29.mp4
 
-#EXTINF:-1 tvg-logo="http://www.kodinerds.net/index.php?.m3u8/Attachment/9910-Music-Video-Mix-png/?thumbnail=1" group-title="Video Musica",Yearmix 2015
+#EXTINF:-1 group-title="Video Musica" tvg-logo="http://www.kodinerds.net/index.php?.m3u8/Attachment/9910-Music-Video-Mix-png/?thumbnail=1",Yearmix 2015
 https://ia600505.us.archive.org/5/items/DJPanduroVideoYearmix2015/DJ%20Panduro%20-%20Video%20Yearmix%202015.mp4
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/4lsDBlE.png" group-title="Video Musica",Classic Project 1 - 70 80 90s Reloaded 2008
+#EXTINF:-1 group-title="Video Musica" tvg-logo="https://i.imgur.com/4lsDBlE.png",Classic Project 1 - 70 80 90s Reloaded 2008
 https://ia601503.us.archive.org/24/items/TheClassicProject1/The%20Classic%20Project%201.mp4
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/4lsDBlE.png" group-title="Video Musica",Classic Project 2 - Pop Eurodance 90s
+#EXTINF:-1 group-title="Video Musica" tvg-logo="https://i.imgur.com/4lsDBlE.png",Classic Project 2 - Pop Eurodance 90s
 https://ia601500.us.archive.org/26/items/TheClassicProject2/The%20Classic%20Project%202.mp4
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/4lsDBlE.png" group-title="Video Musica",Classic Project 3 - Pop 2000-2004
+#EXTINF:-1 group-title="Video Musica" tvg-logo="https://i.imgur.com/4lsDBlE.png",Classic Project 3 - Pop 2000-2004
 https://ia601508.us.archive.org/32/items/TheClassicProject3/The%20Classic%20Project%203.mp4
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/4lsDBlE.png" group-title="Video Musica",Classic Project 4 - 70 80 90s
+#EXTINF:-1 group-title="Video Musica" tvg-logo="https://i.imgur.com/4lsDBlE.png",Classic Project 4 - 70 80 90s
 https://ia601500.us.archive.org/25/items/TheClassicProject4/The%20Classic%20Project%204.mp4
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/4lsDBlE.png" group-title="Video Musica",Classic Project 5 - Rock Pop 90s
+#EXTINF:-1 group-title="Video Musica" tvg-logo="https://i.imgur.com/4lsDBlE.png",Classic Project 5 - Rock Pop 90s
 https://ia801503.us.archive.org/20/items/TheClassicProject5/The%20Classic%20Project%205.mp4
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/4lsDBlE.png" group-title="Video Musica",Classic Project 6 - Pop 2004-2006
+#EXTINF:-1 group-title="Video Musica" tvg-logo="https://i.imgur.com/4lsDBlE.png",Classic Project 6 - Pop 2004-2006
 https://ia601509.us.archive.org/8/items/TheClassicProject6/The%20Classic%20Project%206.mp4
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/4lsDBlE.png" group-title="Video Musica",Classic Project 7 - Reggaeton
+#EXTINF:-1 group-title="Video Musica" tvg-logo="https://i.imgur.com/4lsDBlE.png",Classic Project 7 - Reggaeton
 https://ia601509.us.archive.org/27/items/TheClassicProject7/The%20Classic%20Project%207.mp4
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/4lsDBlE.png" group-title="Video Musica",Classic Project 8 - Espanol
+#EXTINF:-1 group-title="Video Musica" tvg-logo="https://i.imgur.com/4lsDBlE.png",Classic Project 8 - Espanol
 https://ia601500.us.archive.org/11/items/TheClassicProject8/The%20Classic%20Project%208.mp4
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/4lsDBlE.png" group-title="Video Musica",Classic Project 9 - 70 80 90s
+#EXTINF:-1 group-title="Video Musica" tvg-logo="https://i.imgur.com/4lsDBlE.png",Classic Project 9 - 70 80 90s
 https://ia601503.us.archive.org/0/items/TheClassicProject9/The%20Classic%20Project%209.mp4
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/4lsDBlE.png" group-title="Video Musica",Classic Project 10 - Soundtrack
+#EXTINF:-1 group-title="Video Musica" tvg-logo="https://i.imgur.com/4lsDBlE.png",Classic Project 10 - Soundtrack
 https://ia601506.us.archive.org/14/items/TheClassicProject10/The%20Classic%20Project%2010.mp4
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/4lsDBlE.png" group-title="Video Musica",Classic Project 11 - Rock Latino
+#EXTINF:-1 group-title="Video Musica" tvg-logo="https://i.imgur.com/4lsDBlE.png",Classic Project 11 - Rock Latino
 https://ia601508.us.archive.org/21/items/TheClassicProject11/The%20Classic%20Project%2011.mp4
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/4lsDBlE.png" group-title="Video Musica",Classic Project 12 - Onda Disco
+#EXTINF:-1 group-title="Video Musica" tvg-logo="https://i.imgur.com/4lsDBlE.png",Classic Project 12 - Onda Disco
 https://ia601507.us.archive.org/11/items/TheClassicProject12/The%20Classic%20Project%2012.mp4
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/4lsDBlE.png" group-title="Video Musica",Classic Project 13 - Exitos en Espanol
+#EXTINF:-1 group-title="Video Musica" tvg-logo="https://i.imgur.com/4lsDBlE.png",Classic Project 13 - Exitos en Espanol
 https://ia601503.us.archive.org/14/items/TheClassicProject13/The%20Classic%20Project%2013.mp4
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/4lsDBlE.png" group-title="Video Musica",Classic Project 14-1 - Rock Edition CD 1
+#EXTINF:-1 group-title="Video Musica" tvg-logo="https://i.imgur.com/4lsDBlE.png",Classic Project 14-1 - Rock Edition CD 1
 https://ia601509.us.archive.org/16/items/TheClassicProject14.1/The%20Classic%20Project%2014.1.mp4
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/4lsDBlE.png" group-title="Video Musica",Classic Project 14-2 - Rock Edition CD 2
+#EXTINF:-1 group-title="Video Musica" tvg-logo="https://i.imgur.com/4lsDBlE.png",Classic Project 14-2 - Rock Edition CD 2
 https://archive.org/download/TheClassicProject14.2/The%20Classic%20Project%2014.2.mp4
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/4lsDBlE.png" group-title="Video Musica",Bonus Project 3 - Old Skool
+#EXTINF:-1 group-title="Video Musica" tvg-logo="https://i.imgur.com/4lsDBlE.png",Bonus Project 3 - Old Skool
 https://ia801507.us.archive.org/7/items/BonusProject3/Bonus%20Project%203.mp4
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/4lsDBlE.png" group-title="Video Musica",Bonus Project 5 - Tropical Mix
+#EXTINF:-1 group-title="Video Musica" tvg-logo="https://i.imgur.com/4lsDBlE.png",Bonus Project 5 - Tropical Mix
 https://ia601504.us.archive.org/18/items/BonusProject5/Bonus%20Project%205.mp4
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/4lsDBlE.png" group-title="Video Musica",Bonus Project 6 - Tropical Mix 2
+#EXTINF:-1 group-title="Video Musica" tvg-logo="https://i.imgur.com/4lsDBlE.png",Bonus Project 6 - Tropical Mix 2
 https://ia601500.us.archive.org/1/items/BonusProject6/Bonus%20Project%206.mp4
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/4lsDBlE.png" group-title="Video Musica",Bonus Project 7 - Tropical Mix 3
+#EXTINF:-1 group-title="Video Musica" tvg-logo="https://i.imgur.com/4lsDBlE.png",Bonus Project 7 - Tropical Mix 3
 https://ia601500.us.archive.org/5/items/BonusProject7/Bonus%20Project%207.mp4
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/4lsDBlE.png" group-title="Video Musica",Bonus Project 8 - Dance Remixes 2
+#EXTINF:-1 group-title="Video Musica" tvg-logo="https://i.imgur.com/4lsDBlE.png",Bonus Project 8 - Dance Remixes 2
 https://ia601506.us.archive.org/1/items/BonusProject8/Bonus%20Project%208.mp4
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/4lsDBlE.png" group-title="Video Musica",Bonus Project 9 - Pop
+#EXTINF:-1 group-title="Video Musica" tvg-logo="https://i.imgur.com/4lsDBlE.png",Bonus Project 9 - Pop
 https://ia601500.us.archive.org/28/items/BonusProject09/Bonus%20Project%2009.mp4
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/4lsDBlE.png" group-title="Video Musica",Bonus Project 11 - Dance Remixes 3
+#EXTINF:-1 group-title="Video Musica" tvg-logo="https://i.imgur.com/4lsDBlE.png",Bonus Project 11 - Dance Remixes 3
 https://ia601506.us.archive.org/5/items/BonusProject11/Bonus%20Project%2011.mp4
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/4lsDBlE.png" group-title="Video Musica",Bonus Project 14 - Salsa Mix
+#EXTINF:-1 group-title="Video Musica" tvg-logo="https://i.imgur.com/4lsDBlE.png",Bonus Project 14 - Salsa Mix
 https://ia601508.us.archive.org/26/items/BonusProject14/Bonus%20Project%2014.mp4
 
 # ============ Anime ============
@@ -738,106 +741,106 @@ https://ia601508.us.archive.org/26/items/BonusProject14/Bonus%20Project%2014.mp4
 # 📜 LISTA M3U (IPTV) http://locomotiontv.com/envivo/xtv/m3u
 # 📅 GUÍA XMLTV (EPG): http://epg.locomotiontv.com/guia.xml
 
-#EXTINF:-1 tvg-name="Locomotion" tvg-id="Locomotion" tvg-logo="http://locomotiontv.com/locomotion/logo.png" group-title="Anime",Locomotion (Principal)
+#EXTINF:-1 group-title="Anime" tvg-logo="http://locomotiontv.com/locomotion/logo.png" tvg-id="Locomotion" tvg-name="Locomotion",Locomotion (Principal)
 http://51.222.85.85:81/hls/loco/index.m3u8
 
-#EXTINF:-1 tvg-name="Locomotion" tvg-id="Locomotion" tvg-logo="http://locomotiontv.com/locomotion/logo.png" group-title="Anime",Locomotion (High Quality)
+#EXTINF:-1 group-title="Anime" tvg-logo="http://locomotiontv.com/locomotion/logo.png" tvg-id="Locomotion" tvg-name="Locomotion",Locomotion (High Quality)
 http://146.19.49.197:81/live/loco_hi/index.m3u8
 
-#EXTINF:-1 tvg-name="Locomotion" tvg-id="Locomotion" tvg-logo="http://locomotiontv.com/locomotion/logo.png" group-title="Anime",Locomotion (Low Quality)
+#EXTINF:-1 group-title="Anime" tvg-logo="http://locomotiontv.com/locomotion/logo.png" tvg-id="Locomotion" tvg-name="Locomotion",Locomotion (Low Quality)
 http://146.19.49.197:81/live/loco_low/index.m3u8
 
-#EXTINF:-1 tvg-name="Locomotion" tvg-id="Locomotion" tvg-logo="http://locomotiontv.com/locomotion/logo.png" group-title="Anime",Locomotion (Adaptable)
+#EXTINF:-1 group-title="Anime" tvg-logo="http://locomotiontv.com/locomotion/logo.png" tvg-id="Locomotion" tvg-name="Locomotion",Locomotion (Adaptable)
 http://146.19.49.197:81/live/loco.m3u8
 
-#EXTINF:-1 tvg-name="AnimeZoneTV" tvg-id="AZTV" tvg-logo="http://locomotiontv.com/locomotion/aztv_logo.png" group-title="Anime",AnimeZoneTV
+#EXTINF:-1 group-title="Anime" tvg-logo="http://locomotiontv.com/locomotion/aztv_logo.png" tvg-id="AZTV" tvg-name="AnimeZoneTV",AnimeZoneTV
 http://animezonetv.com/hls/stream.m3u8
 
-#EXTINF:-1 tvg-name="Anime XTV" tvg-id="animextv" tvg-logo="http://locomotiontv.com/locomotion/aztv_logo.png" group-title="Anime",Anime XTV (High Server 1)
+#EXTINF:-1 group-title="Anime" tvg-logo="http://locomotiontv.com/locomotion/aztv_logo.png" tvg-id="animextv" tvg-name="Anime XTV",Anime XTV (High Server 1)
 http://animezonetv.net:81/live_hls/animetest/index.m3u8
 
-#EXTINF:-1 tvg-name="Anime XTV" tvg-id="animextv" tvg-logo="http://locomotiontv.com/locomotion/aztv_logo.png" group-title="Anime",Anime XTV (High Server 2)
+#EXTINF:-1 group-title="Anime" tvg-logo="http://locomotiontv.com/locomotion/aztv_logo.png" tvg-id="animextv" tvg-name="Anime XTV",Anime XTV (High Server 2)
 http://146.19.49.197:81/live/animextv_hi/index.m3u8
 
 # ============ Canales de Deportes ============
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/8cnXJcu.png" group-title="Canales de Deportes", Red Bull TV | FHD
+#EXTINF:-1 group-title="Canales de Deportes" tvg-logo="https://i.imgur.com/8cnXJcu.png", Red Bull TV | FHD
 https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/KO9XhLU.png" group-title="Canales de Deportes", Sporting | HD
+#EXTINF:-1 group-title="Canales de Deportes" tvg-logo="https://i.imgur.com/KO9XhLU.png", Sporting | HD
 http://unlimited6-cl.dps.live/sportinghd/sportinghd.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://127.0.0.1" group-title="Canales de Deportes",Valparaiso Sporting | CL
+#EXTINF:-1 group-title="Canales de Deportes" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Valparaiso Sporting | CL
 https://unlimited1-cl-isp.dps.live/sportinghd/sportinghd.smil/playlist.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/OprRgQN.png" group-title="Canales de Deportes",eSports Max TV
+#EXTINF:-1 group-title="Canales de Deportes" tvg-logo="https://i.imgur.com/OprRgQN.png",eSports Max TV
 https://iptv-nexus-xtream.bulutworks.workers.dev/play/10275.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/OprRgQN.png" group-title="Canales de Deportes",eSports Max TV (1080p)
+#EXTINF:-1 group-title="Canales de Deportes" tvg-logo="https://i.imgur.com/OprRgQN.png",eSports Max TV (1080p)
 https://cdnlive.klicgo.net/esportsmax/live/playlist_dvr.m3u8
 
 # ============ Canales de Costa Rica ============
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Multimedios_Television.png/200px-Multimedios_Television.png" group-title="Canales de Costa Rica", Multimedios (Costa Rica)
+#EXTINF:-1 group-title="Canales de Costa Rica" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Multimedios_Television.png/200px-Multimedios_Television.png", Multimedios (Costa Rica)
 http://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8?ref=http://www.multimedios.com
 
 # https://xtrematv.com/?num=1
-#EXTINF:-1 tvg-logo="https://xtrematv.com/wp-content/uploads/2025/11/logo-600x250-1.png" group-title="Canales de Costa Rica", Extrema TV
+#EXTINF:-1 group-title="Canales de Costa Rica" tvg-logo="https://xtrematv.com/wp-content/uploads/2025/11/logo-600x250-1.png", Extrema TV
 https://vtm1.msinteractiva.com/canal1/canal1/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://imgur.com/PS3hllN.png" group-title="Canales de Costa Rica", Extrema TV (Costa Rica)
+#EXTINF:-1 group-title="Canales de Costa Rica" tvg-logo="https://imgur.com/PS3hllN.png", Extrema TV (Costa Rica)
 http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://imgur.com/PS3hllN.png" group-title="Canales de Costa Rica", Extrema TV (Costa Rica)
+#EXTINF:-1 group-title="Canales de Costa Rica" tvg-logo="https://imgur.com/PS3hllN.png", Extrema TV (Costa Rica)
 # https://5bf8041cb3fed.streamlock.net:443/extrematv/extrematv/playlist.m3u8
 https://627bb251f23c7.streamlock.net:444/ExtremaTV/ExtremaTV/playlist.m3u8 
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/wYbrT2X/Logo-Extrema-TV-Kids.png" group-title="Canales de Costa Rica",Extrema TV Kids | ND
+#EXTINF:-1 group-title="Canales de Costa Rica" tvg-logo="https://i.ibb.co/wYbrT2X/Logo-Extrema-TV-Kids.png",Extrema TV Kids | ND
 https://627bb251f23c7.streamlock.net:444/ExtremaKids/ExtremaKids/playlist.m3u8
 
 # ============ Canales Mexicanos ============
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/897e9wy.png" group-title="Canales Mexicanos", Teleritmo | SD
+#EXTINF:-1 group-title="Canales Mexicanos" tvg-logo="https://i.imgur.com/897e9wy.png", Teleritmo | SD
 http://mdstrm.com/live-stream-playlist/57b4dc126338448314449d0c.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/kaRhACw.png" group-title="Canales Mexicanos", Sipse TV Cancun | HD
+#EXTINF:-1 group-title="Canales Mexicanos" tvg-logo="https://i.imgur.com/kaRhACw.png", Sipse TV Cancun | HD
 https://webprod.sipse.com.mx:8080/show/tvcun.m3u8
 
-#EXTINF:-1 tvg-logo="http://static-cdn1.ustream.tv/i/channel/picture/2/2/4/2/224294/224294,640x360,b:2.jpg" group-title="Canales Mexicanos", Sipse TV Cancun
+#EXTINF:-1,640x360,b:2.jpg" group-title="Canales Mexicanos", Sipse TV Cancun
 https://webprod.sipse.com.mx:8080/show/tvcun.m3u8
 
-#EXTINF:-1 tvg-logo="http://tvonlinegratis.com/wp-content/uploads/2014/06/Canal10-Chiapas-Logo-300x300.jpg" group-title="Canales Mexicanos", Canal 10 Chiapas
+#EXTINF:-1 group-title="Canales Mexicanos" tvg-logo="http://tvonlinegratis.com/wp-content/uploads/2014/06/Canal10-Chiapas-Logo-300x300.jpg", Canal 10 Chiapas
 https://5ca9af4645e15.streamlock.net/chiapas/videochiapas/chunklist_w462891777.m3u8
 
-#EXTINF:-1 tvg-logo="https://ii.ct-stc.com/2/logos/empresas/2016/03/29/6cb2130990c748ada472thumbnail.png" group-title="Canales Mexicanos", Canal 6 (Michoacan)
+#EXTINF:-1 group-title="Canales Mexicanos" tvg-logo="https://ii.ct-stc.com/2/logos/empresas/2016/03/29/6cb2130990c748ada472thumbnail.png", Canal 6 (Michoacan)
 http://streamingcws20.com:1935/canal6mich/videocanal6mich/chunklist_w848387750.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/k2T6u4G.png" group-title="Canales Mexicanos", Miami TV | HD | Mexico
+#EXTINF:-1 group-title="Canales Mexicanos" tvg-logo="https://i.imgur.com/k2T6u4G.png", Miami TV | HD | Mexico
 https://59ec5453559f0.streamlock.net/mexicotv/smil:miamitvmexico/chunklist_w1931827340_b1896000.m3u8
 
-#EXTINF:-1 tvg-logo="https://127.0.0.1" group-title="Canales Mexicanos",AMX Noticias | MX
+#EXTINF:-1 group-title="Canales Mexicanos" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",AMX Noticias | MX
 https://5e50264bd6766.streamlock.net/mexiquense2/videomexiquense2/playlist.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 tvg-logo="https://127.0.0.1" group-title="Canales Mexicanos",Canal 66 El Canal de las Noticias | MX
+#EXTINF:-1 group-title="Canales Mexicanos" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Canal 66 El Canal de las Noticias | MX
 https://60417ddeaf0d9.streamlock.net:443/canal66/smil:canal66.smil/playlist.m3u8?PlaylistM3UCL
 
 # ============ Canales Peruanos ============
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Xwbpj7i.jpg" group-title="Canales Peruanos", Ovacion | SD
+#EXTINF:-1 group-title="Canales Peruanos" tvg-logo="https://i.imgur.com/Xwbpj7i.jpg", Ovacion | SD
 http://cdn2.ujjina.com:1935/iptvovacion1/liveovacion1tv/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://www.m3u.cl/logo/43_Turbo_Mix_TV.png" group-title="Canales Peruanos",Turbo Mix TV | PE
+#EXTINF:-1 group-title="Canales Peruanos" tvg-logo="https://www.m3u.cl/logo/43_Turbo_Mix_TV.png",Turbo Mix TV | PE
 https://7.innovatestream.pe:19360/turbomixoficial/turbomixoficial.m3u8?PlaylistM3UCL
 
 # ============ Canales Japoneses ============
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/fFgKYAw.png" group-title="Canales Japoneses", Shop Channel | SD
+#EXTINF:-1 group-title="Canales Japoneses" tvg-logo="https://i.imgur.com/fFgKYAw.png", Shop Channel | SD
 https://stream3.shopch.jp/httporiginlivech1/ch1.stream_1280p/chunklist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/fFgKYAw.png" group-title="Canales Japoneses", Shop Channel | HD
+#EXTINF:-1 group-title="Canales Japoneses" tvg-logo="https://i.imgur.com/fFgKYAw.png", Shop Channel | HD
 http://stream1.shopch.jp/HLS/out1/prog_index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/8crfd4t.jpg" group-title="Canales Japoneses", TV Asahi | SD
+#EXTINF:-1 group-title="Canales Japoneses" tvg-logo="https://i.imgur.com/8crfd4t.jpg", TV Asahi | SD
 https://tvasahi.mov3.co/hls/tvasahi.m3u8
 
 # ============ Canales Miscelaneos ============
@@ -854,22 +857,22 @@ http://static.france24.com/live/F24_ES_LO_HLS/live_web.m3u8?PlaylistM3UCL
 #EXTINF:-1 group-title="Canales Miscelaneos" tvg-logo="https://www.m3u.cl/logo/506_Arirang.png",Arirang | KR
 http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 group-title="Canales Miscelaneos" tvg-logo="https://127.0.0.1",Aljazeera Arabic | QA
+#EXTINF:-1 group-title="Canales Miscelaneos" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Aljazeera Arabic | QA
 https://live-hls-web-aja.getaj.net/AJA/index.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 group-title="Canales Miscelaneos" tvg-logo="https://127.0.0.1",DW English | DE
+#EXTINF:-1 group-title="Canales Miscelaneos" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",DW English | DE
 https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 group-title="Canales Miscelaneos" tvg-logo="https://127.0.0.1",DW Español | DE
+#EXTINF:-1 group-title="Canales Miscelaneos" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",DW Español | DE
 https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/index.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 group-title="Canales Miscelaneos" tvg-logo="https://127.0.0.1",Net TV | AR
+#EXTINF:-1 group-title="Canales Miscelaneos" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Net TV | AR
 https://unlimited1-cl-isp.dps.live/nettv/nettv.smil/playlist.m3u8?PlaylistM3UCL
 
 #EXTINF:-1 group-title="Canales Miscelaneos" tvg-logo="https://www.m3u.cl/logo/22_Video_Tour_Channel.png",Video Tour Channel | CR
 http://k4.usastreams.com/videotour/videotour/playlist.m3u8?PlaylistM3UCL
 
-#EXTINF:-1 group-title="Canales Miscelaneos" tvg-logo="https://127.0.0.1",Cadena Elite | ES
+#EXTINF:-1 group-title="Canales Miscelaneos" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Cadena Elite | ES
 https://cloudvideo.servers10.com:8081/8004/index.m3u8?PlaylistM3UCL
 
 # ============================================================

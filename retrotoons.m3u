@@ -1,7 +1,7 @@
 #EXTM3U
 
 # ============================================================
-# 📺 CANALES DE TV Y RADIOS RETRO TOONS
+# 📺 CANALES DE TV Y RADIOS ONLINE
 # ============================================================
 # 🔥 Recopilado por: dZh0ni
 # ⚖️ Licencia: MIT © 2026 dZh0ni
@@ -39,11 +39,11 @@ https://183.giatvcdn.com/giatvplayout7/giatv-210075/playlist.m3u8
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.ibb.co/chkybmzX/Janimotion.png",Janimotion
 https://janimotion.com/hls/janimotion/index.m3u8
 
-#EXTINF:-1 group-title="Retro Toons" tvg-logo="http://locomotiontv.com/locomotion/logo.png",Locomotion HD
-http://146.19.49.197:81/live/loco_hi/index.m3u8
-
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/5OYccJH.png",Gogoplay TV
 https://183.giatvcdn.com/giatv/giatv-NEOGOGOPLAY/NEOGOGOPLAY/playlist.m3u8
+
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="http://locomotiontv.com/locomotion/logo.png",Locomotion HD
+http://146.19.49.197:81/live/loco_hi/index.m3u8
 
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="http://locomotiontv.com/locomotion/aztv_logo.png",Anime XTV op2
 http://146.19.49.197:81/live/animextv_hi/index.m3u8
@@ -80,7 +80,7 @@ https://183.giatvcdn.com/giatvplayout7/giatv-210394/playlist.m3u8
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/Oj3hEBh.jpeg" tvg-name="MAX Anime", MAX Anime
 https://cdnlive.klicgo.net/maxanime/live/playlist.m3u8
 
-#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/HQZQyWt.png",ADN TV Plus FR
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://can-live.com/pictures/adn_tv_1780314204.png",ADN TV Plus FR
 https://d3b73b34o7cvkq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gz2sgqzp076kf/adn.m3u8
 
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://imgur.com/lX64Y6G.png",Jetix Pl
@@ -100,6 +100,9 @@ https://183.giatvcdn.com/ssh101/ssh101/foxkids2/playlist.m3u8
 
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://cncity.live/assets/logo.png",CN City
 https://envivo.cncity.live/hls/envivo.m3u8
+
+#EXTINF:-1 tvg-name="Cartoon Cartoons" tvg-logo="https://can-live.com/pictures/cartoon-cartoons_1795478416.jpg" group-title="Retro Toons", Cartoon Cartoons
+https://cartooncartoons.thatsoretro.com/hls/stream.m3u8
 
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/RUuoMlL.png",Canal LMS HD
 https://183.giatvcdn.com/ssh101/ssh101/canallms/playlist.m3u8
