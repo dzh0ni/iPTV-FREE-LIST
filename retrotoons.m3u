@@ -214,12 +214,6 @@ https://srt01.logicahost.com.br/senal3/index.m3u8
 # https://video06.logicahost.com.br/aretroplustv03/aretroplustv03/playlist.m3u8
 # https://video06.logicahost.com.br/aretroplustv03/aretroplustv03/main_stream.m3u8
 
-#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://gia.tv/streams/pptv/210370.png?1796248591",GMM Terror
-https://183.giatvcdn.com/giatvplayout7/giatv-210370/playlist.m3u8
-
-#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://www.chiletvapp.com/panel/uploads/mobile_6ab5bcdb66947.jpg",Cine Terror
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=16194
-
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://ssh101.com/img/simptestnews.jpg",Los Simpsons 24/7
 https://183.giatvcdn.com/ssh101/ssh101/simptestnews/playlist.m3u8
 
