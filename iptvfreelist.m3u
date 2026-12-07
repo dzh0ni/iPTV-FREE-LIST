@@ -327,9 +327,6 @@ https://cl-2.backend.energeek.cl/bkp/egretro/mobile/index.m3u8?token=W3bEnerG33k
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://cdn.m3u.cl/logo/1112_EnerGeek_FAN.png",EnerGeek FAN
 https://cl-2.backend.energeek.cl/bkp/egfanweb/index.m3u8?token=D3m0M3UCLWeb
 
-#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://cdn.m3u.cl/logo/1266_EnerGeek_Radio.png",EnerGeek Radio
-https://cl-2.backend.energeek.cl/bkp/egradioweb/index.m3u8?token=D3m0M3UCLWeb
-
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/bHoFrHs.png",El Magic
 https://kali.vdopanel.com:3957/stream/play.m3u8
 
@@ -420,7 +417,6 @@ https://183.giatvcdn.com/giatvplayout7/giatv-210370/playlist.m3u8
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://www.chiletvapp.com/panel/uploads/mobile_6ab5bcdb66947.jpg",Cine Terror
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=16194
 
-
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://ssh101.com/img/simptestnews.jpg",Los Simpsons 24/7
 https://183.giatvcdn.com/ssh101/ssh101/simptestnews/playlist.m3u8
 
@@ -457,6 +453,9 @@ https://183.giatvcdn.com/giatvplayout7/giatv-210932/playlist.m3u8
 
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://gia.tv/streams/pptv/210858.png?1795043759",Cuentos de la Cripta 24/7
 https://183.giatvcdn.com/giatvplayout7/giatv-210858/playlist.m3u8
+
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://cdn.m3u.cl/logo/1266_EnerGeek_Radio.png",EnerGeek Radio
+https://cl-2.backend.energeek.cl/bkp/egradioweb/index.m3u8?token=D3m0M3UCLWeb
 
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://gia.tv/streams/pptv/210394.jpeg?1796248574",City Pop Japones
 https://183.giatvcdn.com/giatvplayout7/giatv-210394/playlist.m3u8
