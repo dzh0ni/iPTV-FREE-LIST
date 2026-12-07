@@ -95,7 +95,7 @@ https://183.giatvcdn.com/ssh101/ssh101/foxkids2/playlist.m3u8
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://cncity.live/assets/logo.png",CN City
 https://envivo.cncity.live/hls/envivo.m3u8
 
-#EXTINF:-1 tvg-logo="https://can-live.com/pictures/cartoon-cartoons_1795478416.jpg" group-title="Retro Toons",Cartoon Cartoons
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://can-live.com/pictures/cartoon-cartoons_1795478416.jpg",Cartoon Cartoons
 https://cartooncartoons.thatsoretro.com/hls/stream.m3u8
 
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/RUuoMlL.png",Canal LMS HD
