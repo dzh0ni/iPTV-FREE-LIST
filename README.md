@@ -27,9 +27,11 @@ https://raw.githubusercontent.com/dzh0ni/iPTV-FREE-LIST/master/retrotoons.m3u
 ```
 :memo: Pueden usar esta lista en PC, Mac, iPhone, Android, Linux, Raspberry Pi, Smart TV, etc.
 
+---
+
 ## ▶️ Reproducir en el navegador (sin instalar nada)
 
-Puedes cargar cualquier lista M3U en un reproductor web:
+**Puedes cargar cualquier lista M3U en un reproductor web:**
 
 1. Abre [Free IPTV Player](https://freeiptvplayer.net/iptv-player/)
 2. Pega la URL de una lista (o sube el archivo `.m3u`)
@@ -37,6 +39,8 @@ Puedes cargar cualquier lista M3U en un reproductor web:
 
 > ⚠️ Reproductor de terceros, no afiliado a este repositorio.
 > Tu conexión y las URLs cargadas pasan por ese servicio.
+
+---
 
 # 📺 IPTV Player
 
@@ -71,7 +75,8 @@ Puedes cargar cualquier lista M3U en un reproductor web:
 | OTT Navigator | M3U/M3U8 + Xtream Codes | [Google Play](https://play.google.com/store/apps/details?id=appnovatica.tv) |
 | IPTV Pro | M3U/M3U8 + Xtream Codes (De paga) | [Google Play](https://play.google.com/store/apps/details?id=ru.iptvremote.android.iptv.pro) |
 | Kodi | M3U/M3U8 (Add-on PVR IPTV Simple) | [Descargar](https://kodi.tv/download/android/) |
-| VLC | M3U/M3U8 | [Descargar](https://www.videolan.org/vlc/download-android.html) |
+
+---
 
 ## 📡 lista github.com/iptv-org
 * [GitHub](https://github.com/iptv-org/iptv) - Proyecto Oficial
@@ -129,6 +134,8 @@ Listas de reproducción:
 
 </details>
 
+---
+
 ## 📺 Contenido Online 
 
 **Recomendaciones**
@@ -182,6 +189,8 @@ Listas de reproducción:
 | http://animezonetv.com | AnimeZone TV — Anime Retro, sin cifrado |
 | http://animezonetv.net | AnimeZone TV — Anime Retro, sin cifrado |
 | https://play.mercadolibre.cl | Mercado Play - Peliculas y Series |
+
+---
 
 ## :star2: Contribuciones
 
