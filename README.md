@@ -29,16 +29,18 @@ https://raw.githubusercontent.com/dzh0ni/iPTV-FREE-LIST/master/retrotoons.m3u
 
 ---
 
-## ▶️ Reproducir en el navegador (sin instalar nada)
+## ▶️ Reproducción en el navegador (sin instalación)
 
-**Puedes cargar cualquier lista M3U en un reproductor web:**
+**Puedes cargar cualquier lista M3U en un reproductor web siguiendo estos pasos:**
 
-1. Abre [Free IPTV Player](https://freeiptvplayer.net/iptv-player/)
-2. Pega la URL de una lista (o sube el archivo `.m3u`)
-3. Listo, reproduce.
+1. Abre [IPTV Free List - Player](https://dzh0ni.github.io/iptvfreelist/).
+2. Haz clic en `Base` para cambiar a `Base ON`; esto activará la lista predeterminada.
+3. **Opcional:** Pega la URL de tu propia lista o sube un archivo `.m3u`.
+4. ¡Listo! Solo selecciona el canal y reproduce.
 
-> ⚠️ Reproductor de terceros, no afiliado a este repositorio.
-> Tu conexión y las URLs cargadas pasan por ese servicio.
+> ⚠️ **Nota:** Este es un reproductor propio y no está afiliado a terceros.
+> Tu conexión y las URLs cargadas pasan directamente por nuestro servicio.
+> Libre de anuncios (ADS) y sin recopilación de datos.
 
 ---
 
