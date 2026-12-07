@@ -387,9 +387,7 @@ https://183.giatvcdn.com/giatv/giatv-ZYOONTV/ZYOONTV/playlist.m3u8
 
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/sDTp6BD.png",RetroX TV
 https://183.giatvcdn.com/giatvplayout7/giatv-209163/tracks-v1a1/mono.ts.m3u8
-
-#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/sDTp6BD.png",RetroX TV Plus
-https://stream-retroxtv.site/w/QNibZ7nyJCWBSqNgme03EG4r.m3u8
+# https://stream-retroxtv.site/w/QNibZ7nyJCWBSqNgme03EG4r.m3u8
 
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://imgur.com/bdXY34n.png",TV Retro Palmares
 https://183.giatvcdn.com/ssh101/ssh101/tvretropalmares/playlist.m3u8
@@ -411,35 +409,17 @@ https://acceso.mediosdecostarica.com:3873/hybrid/play.m3u8
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://image.winudf.com/v2/image1/Y29tLnByb2RzaXMucGFudGFsbGFjbGFzaWNhX3NjcmVlbl8wXzE2NzE4MjM4NzRfMDgy/screen-0.jpg?fakeurl=1&type=.jpg",Pantalla Clásica
 https://183.giatvcdn.com/ssh101/ssh101/pantallaclasics/playlist.m3u8
 
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/v93TP0W.jpg",Retro Plus TV Señal 3 - Cine
+https://srt01.logicahost.com.br/senal3/index.m3u8
+# https://video06.logicahost.com.br/aretroplustv03/aretroplustv03/playlist.m3u8
+# https://video06.logicahost.com.br/aretroplustv03/aretroplustv03/main_stream.m3u8
+
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://gia.tv/streams/pptv/210370.png?1796248591",GMM Terror
 https://183.giatvcdn.com/giatvplayout7/giatv-210370/playlist.m3u8
 
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://www.chiletvapp.com/panel/uploads/mobile_6ab5bcdb66947.jpg",Cine Terror
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=16194
 
-#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://gia.tv/streams/pptv/210394.jpeg?1796248574",City Pop Japones
-https://183.giatvcdn.com/giatvplayout7/giatv-210394/playlist.m3u8
-
-#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://www.m3u.cl/logo/21_Retro_Music_Television.png",Retro Music Television
-http://stream.mediawork.cz/retrotv/smil:retrotv2.smil/playlist.m3u8?PlaylistM3UCL
-
-#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://cdn.m3u.cl/logo/1765_Retromusica_Television.png",Retromusica Television
-https://vdochile.com:3864/stream/play.m3u8
-
-#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/v93TP0W.jpg",Retro Plus TV - Musica
-https://srt01.logicahost.com.br/senal1/index.m3u8
-# https://video06.logicahost.com.br/aretroplustv01/aretroplustv01/playlist.m3u8
-# https://video06.logicahost.com.br/aretroplustv01/aretroplustv01/main_stream.m3u8
-
-#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/v93TP0W.jpg",Retro Plus TV Señal 2 - Musica
-https://srt01.logicahost.com.br/senal2/index.m3u8
-# https://video06.logicahost.com.br/aretroplustv02/aretroplustv02/playlist.m3u8
-# https://video06.logicahost.com.br/aretroplustv02/aretroplustv02/playlist.m3u8
-
-#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/v93TP0W.jpg",Retro Plus TV Señal 3 - Cine
-https://srt01.logicahost.com.br/senal3/index.m3u8
-# https://video06.logicahost.com.br/aretroplustv03/aretroplustv03/playlist.m3u8
-# https://video06.logicahost.com.br/aretroplustv03/aretroplustv03/main_stream.m3u8
 
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://ssh101.com/img/simptestnews.jpg",Los Simpsons 24/7
 https://183.giatvcdn.com/ssh101/ssh101/simptestnews/playlist.m3u8
@@ -477,6 +457,25 @@ https://183.giatvcdn.com/giatvplayout7/giatv-210932/playlist.m3u8
 
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://gia.tv/streams/pptv/210858.png?1795043759",Cuentos de la Cripta 24/7
 https://183.giatvcdn.com/giatvplayout7/giatv-210858/playlist.m3u8
+
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://gia.tv/streams/pptv/210394.jpeg?1796248574",City Pop Japones
+https://183.giatvcdn.com/giatvplayout7/giatv-210394/playlist.m3u8
+
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://www.m3u.cl/logo/21_Retro_Music_Television.png",Retro Music Television
+http://stream.mediawork.cz/retrotv/smil:retrotv2.smil/playlist.m3u8?PlaylistM3UCL
+
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://cdn.m3u.cl/logo/1765_Retromusica_Television.png",Retromusica Television
+https://vdochile.com:3864/stream/play.m3u8
+
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/v93TP0W.jpg",Retro Plus TV - Musica
+https://srt01.logicahost.com.br/senal1/index.m3u8
+# https://video06.logicahost.com.br/aretroplustv01/aretroplustv01/playlist.m3u8
+# https://video06.logicahost.com.br/aretroplustv01/aretroplustv01/main_stream.m3u8
+
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/v93TP0W.jpg",Retro Plus TV Señal 2 - Musica
+https://srt01.logicahost.com.br/senal2/index.m3u8
+# https://video06.logicahost.com.br/aretroplustv02/aretroplustv02/playlist.m3u8
+# https://video06.logicahost.com.br/aretroplustv02/aretroplustv02/playlist.m3u8
 
 # ============ Radios Chilenas ============
 
