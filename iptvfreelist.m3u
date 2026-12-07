@@ -292,7 +292,7 @@ https://183.giatvcdn.com/ssh101/ssh101/foxkids2/playlist.m3u8
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://cncity.live/assets/logo.png",CN City
 https://envivo.cncity.live/hls/envivo.m3u8
 
-#EXTINF:-1 tvg-logo="https://can-live.com/pictures/cartoon-cartoons_1795478416.jpg" group-title="Retro Toons",Cartoon Cartoons
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://can-live.com/pictures/cartoon-cartoons_1795478416.jpg",Cartoon Cartoons
 https://cartooncartoons.thatsoretro.com/hls/stream.m3u8
 
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/RUuoMlL.png",Canal LMS HD
@@ -478,58 +478,58 @@ https://srt01.logicahost.com.br/senal2/index.m3u8
 
 # ============ Radios Chilenas ============
 
-#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="",Radio Nuevo Mundo (88.9 FM Ovalle)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Radio Nuevo Mundo (88.9 FM Ovalle)
 http://190.82.105.90:8012/stream/1/
 
-#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="",Radio Bio Bio Valdivia (88.9 FM Valdivia)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Radio Bio Bio Valdivia (88.9 FM Valdivia)
 https://unlimited3-cl.dps.live/biobiovaldivia/aac/icecast.audio
 
-#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="",Agricultura (92.1 FM)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Agricultura (92.1 FM)
 http://unlimited3-cl.dps.live/agricultura/aac/icecast.audio
 
-#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="",La Clave (92.9 FM)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",La Clave (92.9 FM)
 http://tunein.digitalproserver.com/laclavebb.aac
 
-#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="",Universo (93.7 FM)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Universo (93.7 FM)
 http://unlimited3-cl.dps.live/universo/mp3/icecast.audio
 
-#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="",Radio Bio Bio Valparaiso (96.7 FM Valparaiso)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Radio Bio Bio Valparaiso (96.7 FM Valparaiso)
 https://unlimited3-cl.dps.live/biobiovalparaiso/aac/icecast.audio
 
-#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="",Radio Bio Bio Puerto Montt (94.9 Puerto Montt)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Radio Bio Bio Puerto Montt (94.9 Puerto Montt)
 https://unlimited3-cl.dps.live/biobiopuertomontt/aac/icecast.audio
 
-#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="",Beethoven (96.5 FM)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Beethoven (96.5 FM)
 http://unlimited3-cl.dps.live/beethovenfm/go/audio/now/livestream1.m3u8
 
-#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="",Radio Bio Bio Concepcion (98.1 FM Concepcion)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Radio Bio Bio Concepcion (98.1 FM Concepcion)
 https://unlimited3-cl.dps.live/biobioconcepcion/aac/icecast.audio
 
-#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="",Radio Bio Bio Santiago (99.7 FM)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Radio Bio Bio Santiago (99.7 FM)
 http://unlimited11-cl.dps.live/biobiosantiago/aac/icecast.audio
 
-#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="",Paula FM (100.5 FM)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Paula FM (100.5 FM)
 http://unlimited1-us.dps.live/radiopaula/go/audio/now/livestream1.m3u8
 
-#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="",Radio Las Nieves (102.9 FM Puerto Aysen)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Radio Las Nieves (102.9 FM Puerto Aysen)
 http://audio2.tustreaming.cl:8044/stream
 
-#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="",Radio Bio Bio Osorno (106.5 FM Osorno)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Radio Bio Bio Osorno (106.5 FM Osorno)
 https://unlimited3-cl.dps.live/biobioosorno/aac/icecast.audio
 
-#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="",Cooperativa (106.7 FM)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Cooperativa (106.7 FM)
 http://unlimited3-cl.dps.live/cooperativafm/aac/icecast.audio
 
-#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="",Radio Galaxia (Online)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Radio Galaxia (Online)
 http://sscl.denialstream.com:8830/;stream/1.mp3
 
-#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="",Nuevo Mundo (930 AM)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Nuevo Mundo (930 AM)
 http://190.82.105.90:8012/;
 
-#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="",Punto Siete (Valparaiso)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Punto Siete (Valparaiso)
 http://unlimited3-cl.dps.live/p7valparaiso/aac/icecast.audio
 
-#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="",Mi Radio (La Serena)
+#EXTINF:-1 group-title="Radios Chilenas" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Mi Radio (La Serena)
 http://s6.jcwebnew.com:9020/stream
 
 # ============ Radios Chilenas con Video ============
@@ -572,33 +572,33 @@ https://unlimited2-cl-isp.dps.live/pudahueltv/pudahueltv.smil/playlist.m3u8?Play
 
 # ============ Radios Internacionales ============
 
-#EXTINF:-1 group-title="Radios Internacionales" tvg-logo="",SBS Pop Asia
+#EXTINF:-1 group-title="Radios Internacionales" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",SBS Pop Asia
 https://sbs-ice.streamguys1.com/sbs-popasia-sbs-web
 
-#EXTINF:-1 group-title="Radios Internacionales" tvg-logo="",Anison FM
+#EXTINF:-1 group-title="Radios Internacionales" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Anison FM
 http://pool.anison.fm:9000/AniSonFM(320)
 
-#EXTINF:-1 group-title="Radios Internacionales" tvg-logo="",JapanNext Radio
+#EXTINF:-1 group-title="Radios Internacionales" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",JapanNext Radio
 http://perseus.shoutca.st:8803/stream
 
-#EXTINF:-1 group-title="Radios Internacionales" tvg-logo="",Los 40 (España)
+#EXTINF:-1 group-title="Radios Internacionales" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Los 40 (España)
 http://20043.live.streamtheworld.com/LOS40_SC
 
-#EXTINF:-1 group-title="Radios Internacionales" tvg-logo="",Super Tokio Radio
+#EXTINF:-1 group-title="Radios Internacionales" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Super Tokio Radio
 http://streamer.radio.co/s83eb8ff39/listen
 
-#EXTINF:-1 group-title="Radios Internacionales" tvg-logo="",Anime Nexus (Mexico)
+#EXTINF:-1 group-title="Radios Internacionales" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Anime Nexus (Mexico)
 http://radio.animenexus.mx:8000/animenexus
 
-#EXTINF:-1 group-title="Radios Internacionales" tvg-logo="",Pop Radio (Argentina)
+#EXTINF:-1 group-title="Radios Internacionales" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Pop Radio (Argentina)
 http://popradio.stweb.tv:1935/popradio/live/playlist.m3u8
 
-#EXTINF:-1 group-title="Radios Internacionales" tvg-logo="",Antena 1 (Brasil)
+#EXTINF:-1 group-title="Radios Internacionales" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Antena 1 (Brasil)
 https://antenaone.crossradio.com.br/stream/1
 
 # ============ Radios Internacionales con Video ============
 
-#EXTINF:-1 group-title="Radios Internacionales con Video" tvg-logo="",Radio Delta International 
+#EXTINF:-1 group-title="Radios Internacionales con Video" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Radio Delta International 
 https://w1.mediastreaming.it/deltainternational/livestream/chunklist_w1146403839.m3u8
 
 # ============ Canales de Musica ============
