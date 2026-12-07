@@ -1,1 +1,1 @@
-IPTV Free List 
+IPTV Free List - Player
