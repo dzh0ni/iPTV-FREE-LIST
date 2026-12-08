@@ -209,4 +209,6 @@ Las listas y enlaces de terceros pertenecen a sus respectivos autores y se rigen
 
 - :busts_in_silhouette: **dZh0ni:** [Telegram](https://t.me/dZh0ni_Dev) — Mantenedor del repositorio
 
-☆ dZh0ni ☆
+<p align="right">
+  <img src="https://img.shields.io/badge/Developer%20by-dZh0ni-blue?style=flat-square" alt="NG">
+</p>
