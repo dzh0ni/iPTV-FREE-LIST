@@ -336,9 +336,11 @@ https://kiiroilabs.ddns.net/magickids/stream/stream.m3u8
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/aSJxuYm.png",Magic Kids Ar
 https://183.giatvcdn.com/giatv/giatv-magicplus/magicplus/playlist.m3u8
 
+# https://retromagico.wixsite.com/inicio
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/qFndbzN.png",Retro Mágico
 https://183.giatvcdn.com/ssh101/ssh101/retromagicocnl/playlist.m3u8
 
+# https://retromagico.wixsite.com/inicio
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/qFndbzN.png",Retro Mágico op2
 https://183.giatvcdn.com/giatv/giatv-retromagicochnl/retromagicochnl/playlist.m3u8
 
