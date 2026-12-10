@@ -42,6 +42,7 @@ https://dzh0ni.github.io/iptvfreelist/steam/retrotoons.m3u
 > Tu conexión y las URLs cargadas pasan directamente por nuestro servicio.
 > Libre de anuncios (ADS) y sin recopilación de datos.
 
+- **Alternativa de terceros (no afiliada):** [Free IPTV Player](https://freeiptvplayer.net/iptv-player/) — permite cargar una URL M3U o subir un archivo M3U sin instalar software.
 ---
 
 # 📺 IPTV Player
