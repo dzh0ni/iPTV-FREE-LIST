@@ -166,7 +166,7 @@ https://raw.githubusercontent.com/dzh0ni/iPTV-FREE-LIST/master/retrotoons.m3u
 
 </details>
 
-> 👉 **Contenido Online**
+**Contenido Online**
 
 | 🌐 Enlace | 📝 Nota |
 |---|---|
