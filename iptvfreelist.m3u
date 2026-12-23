@@ -224,11 +224,11 @@ https://5eaccbab48461.streamlock.net:1936/8112/8112/playlist.m3u8?PlaylistM3UCL
 https://183.giatvcdn.com/giatv/giatv-Retrotoonstv/Retrotoonstv/playlist.m3u8
 # https://183.giatvcdn.com/ssh101/ssh101/retrotoons/playlist.m3u8
 
-#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://serenotv.com/wp-content/uploads/2026/11/locomotion-90-127x150.jpg",Locomotion 90
-https://serenotv.com/canal-locomotion-90.m3u8
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://serenotv.com/uploads/canales/2026/12/locomotion-80139196.png",Canal Locomotion 90 (1996-1999)
+https://serenotv.com/canal-locomotion-90.m3u8?t=1798011690.nRwOHMjQeLO6d2XKzCSWMK
 
-#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://serenotv.com/wp-content/uploads/2025/06/locomotion-150x150.jpg",Locomotion
-https://serenotv.com/canal-locomotion.m3u8
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://serenotv.com/uploads/canales/2026/12/locomotion-d2f7e45f.jpg",Canal Locomotion (2000-2005)
+https://serenotv.com/canal-locomotion.m3u8?t=1798011857.GZEB9SrFvRqOgkdabItAMc
 
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.ibb.co/xQBQyJy/Logo-Locomotion-1.png",Locomotion 24/7 HD
 https://183.giatvcdn.com/giatvplayout7/giatv-210075/playlist.m3u8
@@ -470,7 +470,7 @@ https://srt01.logicahost.com.br/senal1/index.m3u8
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/v93TP0W.jpg",Retro Plus TV Señal 2 - Musica
 https://srt01.logicahost.com.br/senal2/index.m3u8
 # https://video06.logicahost.com.br/aretroplustv02/aretroplustv02/playlist.m3u8
-# https://video06.logicahost.com.br/aretroplustv02/aretroplustv02/playlist.m3u8
+# https://video06.logicahost.com.br/aretroplustv02/aretroplustv02/main_stream.m3u8
 
 # ============ Radios Chilenas ============
 

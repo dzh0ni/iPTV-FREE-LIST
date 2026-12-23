@@ -27,11 +27,11 @@
 https://183.giatvcdn.com/giatv/giatv-Retrotoonstv/Retrotoonstv/playlist.m3u8
 # https://183.giatvcdn.com/ssh101/ssh101/retrotoons/playlist.m3u8
 
-#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://serenotv.com/wp-content/uploads/2026/11/locomotion-90-127x150.jpg",Locomotion 90
-https://serenotv.com/canal-locomotion-90.m3u8
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://serenotv.com/uploads/canales/2026/12/locomotion-80139196.png",Canal Locomotion 90 (1996-1999)
+https://serenotv.com/canal-locomotion-90.m3u8?t=1798011690.nRwOHMjQeLO6d2XKzCSWMK
 
-#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://serenotv.com/wp-content/uploads/2025/06/locomotion-150x150.jpg",Locomotion
-https://serenotv.com/canal-locomotion.m3u8
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://serenotv.com/uploads/canales/2026/12/locomotion-d2f7e45f.jpg",Canal Locomotion (2000-2005)
+https://serenotv.com/canal-locomotion.m3u8?t=1798011857.GZEB9SrFvRqOgkdabItAMc
 
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.ibb.co/xQBQyJy/Logo-Locomotion-1.png",Locomotion 24/7 HD
 https://183.giatvcdn.com/giatvplayout7/giatv-210075/playlist.m3u8
@@ -156,13 +156,13 @@ https://cloudvideo.servers10.com:8081/8020/index.m3u8
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://cdn.m3u.cl/logo/52_Dreiko_TV.png",Dreiko TV op2
 https://cloudvideo.servers10.com:8081/8020/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Totoro HD
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.ibb.co/ZRSTRnV4/icons-default.jpg",Totoro HD
 https://183.giatvcdn.com/ssh101/ssh101/totorohd/playlist.m3u8
 
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/9crh886.png",Retro TV Online
 https://stream.enlineatv.net/hls/retrotv/index.m3u8
 
-#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.ibb.co/dsPq58Q0/icons-default.jpg",Sumaq TV
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.ibb.co/ZRSTRnV4/icons-default.jpg",Sumaq TV
 https://183.giatvcdn.com/ssh101/ssh101/makins/playlist.m3u8
 
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.ibb.co/pBZrJ3MJ/Logo-Primired.png",Primired HD
@@ -273,7 +273,7 @@ https://srt01.logicahost.com.br/senal1/index.m3u8
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/v93TP0W.jpg",Retro Plus TV Señal 2 - Musica
 https://srt01.logicahost.com.br/senal2/index.m3u8
 # https://video06.logicahost.com.br/aretroplustv02/aretroplustv02/playlist.m3u8
-# https://video06.logicahost.com.br/aretroplustv02/aretroplustv02/playlist.m3u8
+# https://video06.logicahost.com.br/aretroplustv02/aretroplustv02/main_stream.m3u8
 
 # ============================================================
 # 📡 FINAL DE LA PLAYLIST
