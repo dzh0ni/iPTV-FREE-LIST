@@ -110,10 +110,10 @@ https://unlimited6-cl.dps.live/vtv/vtv.smil/playlist.m3u8
 #EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://i.imgur.com/5eMb8Vm.png",Buin Somos Todos | HD | Buin
 https://bst.buin.cl/0.m3u8
 
-#EXTINF:-1 group-title="IPTV Free List" tvg-logo="http://chileiptv.cl/img/logos/file_1486617060.png",Canal 9 Bío Bío
+#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://i.ibb.co/ZRSTRnV4/icons-default.jpg",Canal 9 Bío Bío
 http://unlimited6-cl.dps.live/c9/c9.smil/c9/livestream1/chunks.m3u8
 
-#EXTINF:-1 group-title="IPTV Free List" tvg-logo="http://chileiptv.cl/img/logos/file_1522637574.png",RedBull TV
+#EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://i.ibb.co/ZRSTRnV4/icons-default.jpg",RedBull TV
 https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_928.m3u8
 
 #EXTINF:-1 group-title="IPTV Free List" tvg-logo="https://i.ibb.co/ZRSTRnV4/icons-default.jpg",Dance FM * | CL
@@ -601,7 +601,7 @@ https://w1.mediastreaming.it/deltainternational/livestream/chunklist_w1146403839
 
 # ============ Canales de Musica ============
 
-#EXTINF:-1 group-title="Canales de Musica" tvg-logo="https://retrovisionmia.com/assets/retrovision-logo-BHToA3lv.png",Retro vision TV (720p)
+#EXTINF:-1 group-title="Canales de Musica" tvg-logo="https://i.ibb.co/ZRSTRnV4/icons-default.jpg",Retro vision TV (720p)
 https://5790d294af2dc.streamlock.net/retrovision/retrovision/playlist.m3u8
 
 #EXTINF:-1 group-title="Canales de Musica" tvg-logo="https://i.imgur.com/xZSz9Yt.png",Retro TV Music| SD
@@ -745,7 +745,7 @@ https://cdnlive.klicgo.net/esportsmax/live/playlist_dvr.m3u8
 
 # ============ Canales de Costa Rica ============
 
-#EXTINF:-1 group-title="Canales de Costa Rica" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Multimedios_Television.png/200px-Multimedios_Television.png",Multimedios (Costa Rica)
+#EXTINF:-1 group-title="Canales de Costa Rica" tvg-logo="https://i.ibb.co/ZRSTRnV4/icons-default.jpg",Multimedios (Costa Rica)
 http://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8?ref=http://www.multimedios.com
 
 # https://xtrematv.com/?num=1
@@ -770,7 +770,7 @@ http://mdstrm.com/live-stream-playlist/57b4dc126338448314449d0c.m3u8
 #EXTINF:-1 group-title="Canales Mexicanos" tvg-logo="https://i.imgur.com/kaRhACw.png",Sipse TV Cancun | HD
 https://webprod.sipse.com.mx:8080/show/tvcun.m3u8
 
-#EXTINF:-1 group-title="Canales Mexicanos" tvg-logo="http://tvonlinegratis.com/wp-content/uploads/2014/06/Canal10-Chiapas-Logo-300x300.jpg",Canal 10 Chiapas
+#EXTINF:-1 group-title="Canales Mexicanos" tvg-logo="https://i.ibb.co/ZRSTRnV4/icons-default.jpg",Canal 10 Chiapas
 https://5ca9af4645e15.streamlock.net/chiapas/videochiapas/chunklist_w462891777.m3u8
 
 #EXTINF:-1 group-title="Canales Mexicanos" tvg-logo="https://ii.ct-stc.com/2/logos/empresas/2016/03/29/6cb2130990c748ada472thumbnail.png",Canal 6 (Michoacan)
