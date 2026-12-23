@@ -20,10 +20,16 @@ Lista principal con contenido variado `todo público`
 ```bash
 https://dzh0ni.github.io/iptvfreelist/steam/iptvfreelist.m3u
 ```
+```bash
+https://raw.githubusercontent.com/dzh0ni/iPTV-FREE-LIST/master/iptvfreelist.m3u
+```
 
 Lista Retro Toons con contenido Retro Tv y Anime `todo público`
 ```bash
 https://dzh0ni.github.io/iptvfreelist/steam/retrotoons.m3u
+```
+```bash
+https://raw.githubusercontent.com/dzh0ni/iPTV-FREE-LIST/master/retrotoons.m3u
 ```
 :memo: Pueden usar esta lista en PC, Mac, iPhone, Android, Linux, Raspberry Pi, Smart TV, etc.
 
@@ -39,7 +45,7 @@ https://dzh0ni.github.io/iptvfreelist/steam/retrotoons.m3u
 4. ¡Listo! Solo selecciona el canal y reproduce.
 
 > ⚠️ **Nota:** Este es un reproductor propio y no está afiliado a terceros.
-> Tu conexión y las URLs cargadas pasan directamente por nuestro servicio.
+> Tu conexión y las URLs cargadas pasan directamente por tu navegador web.
 > Libre de anuncios (ADS) y sin recopilación de datos.
 
 ---
@@ -80,12 +86,16 @@ https://dzh0ni.github.io/iptvfreelist/steam/retrotoons.m3u
 
 ---
 
-## 📡 lista github.com/iptv-org
-* [GitHub](https://github.com/iptv-org/iptv) - Proyecto Oficial
+# 📺 Listas IPTV
+
+**Colección de listas de reproducción M3U de acceso público.**
 
 <details>
-<summary>Expandir para ver lista de enlaces y contenido</summary>
+<summary>Expandir para ver todas las listas y enlaces</summary>
 <br>
+
+## 📡 lista github.com/iptv-org
+* [GitHub](https://github.com/iptv-org/iptv) - Proyecto Oficial
 
 | Lista | URL |
 | :--- | :--- |
@@ -95,35 +105,15 @@ https://dzh0ni.github.io/iptvfreelist/steam/retrotoons.m3u
 | Agrupados por país | `https://iptv-org.github.io/iptv/index.country.m3u` |
 | Lista IPTV Lenguaje Español | `https://iptv-org.github.io/iptv/languages/spa.m3u` |
 
-</details>
-
----
-
 ## 📡 lista github.com/Free-TV
 * [GitHub](https://github.com/Free-TV/IPTV) - Proyecto Oficial
-
-<details>
-<summary>Expandir para ver lista de enlaces y contenido</summary>
-<br>
-
-Listas de reproducción:
 
 | Lista | URL |
 | :--- | :--- |
 | Free TV | `https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8` |
 
-</details>
-
----
-
 ## 📡 lista m3u.cl
 * [Pagina web](https://m3u.cl) - Proyecto Oficial
-
-<details>
-<summary>Expandir para ver lista de enlaces y contenido</summary>
-<br>
-
-Listas de reproducción:
 
 | Lista | URL |
 | :--- | :--- |
