@@ -161,26 +161,25 @@ https://raw.githubusercontent.com/dzh0ni/iPTV-FREE-LIST/master/retrotoons.m3u
 - [AdGuard AdBlocker por Adguard Software Ltd](https://addons.mozilla.org/es/firefox/addon/adguard-adblocker/)
 - [Firefox Multi-Account Containers por Firefox](https://addons.mozilla.org/en-US/firefox/addon/multi-account-containers/)
 - [Dark Reader por Dark Reader Ltd](https://addons.mozilla.org/en-US/firefox/addon/darkreader/)
-- [M3U8/HLS Player with Custom Keyboard Controls by Bishal Dahal](https://addons.mozilla.org/en-US/firefox/addon/m3u8-hls-player-with-shortcuts/)
+- [HLS Player by Paul Coding](https://addons.mozilla.org/en-US/firefox/addon/mighty-hls-player/)
 - [TWP - Translate Web Pages por Filipe Ps](https://addons.mozilla.org/es/firefox/addon/traduzir-paginas-web/)
 
 </details>
 
-📡 **Contenido Online** 🌐
-
+> 👉 **Contenido Online**
 | 🌐 Enlace | 📝 Nota |
 |---|---|
 | https://www.m3u.cl | Listas m3u gratis |
-| https://dearbulut.github.io/iptv/ | Web Player Online |
 | https://www.pluto.tv/es | TV gratis |
 | https://app.plex.tv/desktop | Peliculas y TV gratis |
 | https://plus.nasa.gov | NASA TV |
 | https://www.viendotele.cl | TV abierta chilena |
+| https://play.mercadolibre.cl | Mercado Play - Peliculas y Series |
 | https://foxkids.site | Anime Retro |
+| https://dearbulut.github.io/iptv/ | Web Player Online |
 | http://www.locomotiontv.com/envivo | Locomotion — Anime Retro, sin cifrado |
 | http://animezonetv.com | AnimeZone TV — Anime Retro, sin cifrado |
 | http://animezonetv.net | AnimeZone TV — Anime Retro, sin cifrado |
-| https://play.mercadolibre.cl | Mercado Play - Peliculas y Series |
 
 ---
 
