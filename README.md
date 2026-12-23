@@ -50,9 +50,9 @@ https://raw.githubusercontent.com/dzh0ni/iPTV-FREE-LIST/master/retrotoons.m3u
 
 ---
 
-# 📺 IPTV Player
+## 📺 IPTV Player
 
-## 💻 Windows
+**Para Windows**
 
 | App | Acceso | Enlace |
 | :--- | :--- | :--- |
@@ -63,7 +63,7 @@ https://raw.githubusercontent.com/dzh0ni/iPTV-FREE-LIST/master/retrotoons.m3u
 
 ---
 
-## 🤖 Android
+**Para Android**
 
 | App | Acceso | Enlace |
 | :--- | :--- | :--- |
@@ -73,7 +73,7 @@ https://raw.githubusercontent.com/dzh0ni/iPTV-FREE-LIST/master/retrotoons.m3u
 
 ---
 
-## 📺 Android TV / TV Box
+**Para Android TV / TV Box**
 
 | App | Acceso | Enlace |
 | :--- | :--- | :--- |
@@ -86,7 +86,7 @@ https://raw.githubusercontent.com/dzh0ni/iPTV-FREE-LIST/master/retrotoons.m3u
 
 ---
 
-# 📺 Listas IPTV
+## 📺 Listas IPTV
 
 **Colección de listas de reproducción M3U de acceso público.**
 
@@ -94,7 +94,7 @@ https://raw.githubusercontent.com/dzh0ni/iPTV-FREE-LIST/master/retrotoons.m3u
 <summary>Expandir para ver todas las listas y enlaces</summary>
 <br>
 
-## 📡 lista github.com/iptv-org
+> 👉 lista github.com/iptv-org
 * [GitHub](https://github.com/iptv-org/iptv) - Proyecto Oficial
 
 | Lista | URL |
@@ -105,14 +105,14 @@ https://raw.githubusercontent.com/dzh0ni/iPTV-FREE-LIST/master/retrotoons.m3u
 | Agrupados por país | `https://iptv-org.github.io/iptv/index.country.m3u` |
 | Lista IPTV Lenguaje Español | `https://iptv-org.github.io/iptv/languages/spa.m3u` |
 
-## 📡 lista github.com/Free-TV
+> 👉 lista github.com/Free-TV
 * [GitHub](https://github.com/Free-TV/IPTV) - Proyecto Oficial
 
 | Lista | URL |
 | :--- | :--- |
 | Free TV | `https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8` |
 
-## 📡 lista m3u.cl
+> 👉 lista m3u.cl
 * [Pagina web](https://m3u.cl) - Proyecto Oficial
 
 | Lista | URL |
