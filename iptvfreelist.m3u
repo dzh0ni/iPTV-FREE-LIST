@@ -292,6 +292,9 @@ https://183.giatvcdn.com/ssh101/ssh101/foxkids2/playlist.m3u8
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://cncity.live/assets/logo.png",CN City
 https://envivo.cncity.live/hls/envivo.m3u8
 
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://can-live.com/pictures/cartoon-cartoons_1795478416.jpg",Cartoon Clasic
+https://rpn.bozztv.com/gusa/gusa-cartoonclassics/tracks-v1a1/mono.m3u8
+
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://can-live.com/pictures/cartoon-cartoons_1795478416.jpg",Cartoon Cartoons
 https://cartooncartoons.thatsoretro.com/hls/stream.m3u8
 
@@ -312,6 +315,9 @@ https://183.giatvcdn.com/giatvplayout7/giatv-210596/playlist.m3u8
 
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://www.chiletvapp.com/panel/uploads/mobile_6af63ca656f12.png",ENT Classic HD
 https://cdn.40mediagroup.com/live/c7eds/ENT_Classics/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://xtrematv.com/wp-content/uploads/2023/05/LOGO-2023-XT-chico.png",Xtrema Kids
+https://627bb251f23c7.streamlock.net:444/ExtremaKids/ExtremaKids/chunklist_w2104703531.m3u8
 
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://xtrematv.com/wp-content/uploads/2023/05/LOGO-2023-XT-chico.png",Xtrema TV Cartoons
 https://stmv3.voxtvhd.com.br/xtremaretrocartoons/xtremaretrocartoons/playlist.m3u8
@@ -334,6 +340,9 @@ https://kali.vdopanel.com:3957/stream/play.m3u8
 
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/k8hx0C6.png",Magic Kids
 https://kiiroilabs.ddns.net/magickids/stream/stream.m3u8
+
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/k8hx0C6.png",Magic Kids OK
+https://kali.vdopanel.com:3365/stream/play.m3u8
 
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/aSJxuYm.png",Magic Kids Ar
 https://183.giatvcdn.com/giatv/giatv-magicplus/magicplus/playlist.m3u8
