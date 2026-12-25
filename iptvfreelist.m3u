@@ -313,6 +313,9 @@ https://183.giatvcdn.com/giatvplayout7/giatv-210634/playlist.m3u8
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.ibb.co/FL5hwK9w/Delmi-Galicia.png",Delmi Galicia HD
 https://183.giatvcdn.com/giatvplayout7/giatv-210596/playlist.m3u8
 
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/OprRgQN.png",eSports Max TV
+https://cdnlive.klicgo.net/esportsmax/live/playlist_dvr.m3u8
+
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://www.chiletvapp.com/panel/uploads/mobile_6af63ca656f12.png",ENT Classic HD
 https://cdn.40mediagroup.com/live/c7eds/ENT_Classics/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
 
