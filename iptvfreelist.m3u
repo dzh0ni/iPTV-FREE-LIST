@@ -337,19 +337,17 @@ https://cl-2.backend.energeek.cl/bkp/egretro/mobile/index.m3u8?token=W3bEnerG33k
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://cdn.m3u.cl/logo/1112_EnerGeek_FAN.png",EnerGeek FAN
 https://cl-2.backend.energeek.cl/bkp/egfanweb/index.m3u8?token=D3m0M3UCLWeb
 
-#=========================================================
-
+#===
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/bHoFrHs.png",El Magic
 https://kali.vdopanel.com:3957/stream/play.m3u8
 
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/k8hx0C6.png",Magic Kids OK
 https://kali.vdopanel.com:3365/stream/play.m3u8
-# https://kali.vdopanel.com:3053/stream/play.m3u8 
 
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/k8hx0C6.png",Magic Kids OK op2
 https://kali.vdopanel.com:3053/stream/play.m3u8 
 
-#=========================================================
+#===
 
 # https://magickids.site/
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/k8hx0C6.png",Magic Kids
