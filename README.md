@@ -178,6 +178,8 @@ https://raw.githubusercontent.com/dzh0ni/iPTV-FREE-LIST/master/retrotoons.m3u
 | https://www.viendotele.cl | TV abierta chilena |
 | https://play.mercadolibre.cl | Mercado Play - Peliculas y Series |
 | https://foxkids.site | Anime Retro |
+| https://cn-clasico.neocities.org | Anime Retro |
+| https://compulms.blogspot.com/p/canal-variado.html | Anime Retro |
 | https://dearbulut.github.io/iptv/ | Web Player Online |
 | http://www.locomotiontv.com/envivo | Locomotion — Anime Retro, sin cifrado |
 | http://animezonetv.com | AnimeZone TV — Anime Retro, sin cifrado |
