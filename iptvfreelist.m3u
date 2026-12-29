@@ -224,12 +224,6 @@ https://5eaccbab48461.streamlock.net:1936/8112/8112/playlist.m3u8?PlaylistM3UCL
 https://183.giatvcdn.com/giatv/giatv-Retrotoonstv/Retrotoonstv/playlist.m3u8
 # https://183.giatvcdn.com/ssh101/ssh101/retrotoons/playlist.m3u8
 
-#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://serenotv.com/uploads/canales/2026/12/locomotion-80139196.png",Canal Locomotion 90 (1996-1999)
-https://serenotv.com/canal-locomotion-90.m3u8
-
-#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://serenotv.com/uploads/canales/2026/12/locomotion-d2f7e45f.jpg",Canal Locomotion (2000-2005)
-https://serenotv.com/canal-locomotion.m3u8
-
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.ibb.co/xQBQyJy/Logo-Locomotion-1.png",Locomotion 24/7 HD
 https://183.giatvcdn.com/giatvplayout7/giatv-210075/playlist.m3u8
 
