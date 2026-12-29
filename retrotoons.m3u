@@ -57,10 +57,12 @@ https://daiconnect.com/live/hls/tvup/rk-animevisionclassics/.m3u8
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.ibb.co/zWkbw8qX/Logo-Canal-Buzz.png",Canal Buzz HD
 https://183.giatvcdn.com/ssh101/ssh101/canalbuzz2026/playlist.m3u8
 
+# https://www.taltaltv.net/
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://gia.tv/streams/logo/208260.png?1796075659",Taltal TV Animacion
 # https://183.giatvcdn.com/giatv/giatv-TALTALTVANIMACION/TALTALTVANIMACION/chunks.m3u8
 https://183.giatvcdn.com/giatv/giatv-TALTALTVANIMACION/TALTALTVANIMACION/playlist.m3u8
 
+# https://www.taltaltv.net/
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://gia.tv/streams/logo/208260.png?1796075659",Taltal TV Animacion 2
 # https://183.giatvcdn.com/giatv/giatv-TALTALTVANIMACION2/TALTALTVANIMACION2/chunks.m3u8
 https://183.giatvcdn.com/giatv/giatv-TALTALTVANIMACION2/TALTALTVANIMACION2/playlist.m3u8
