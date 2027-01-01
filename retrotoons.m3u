@@ -88,15 +88,6 @@ https://183.giatvcdn.com/ssh101/ssh101/foxkids2/playlist.m3u8
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://cncity.live/assets/logo.png",CN City
 https://envivo.cncity.live/hls/envivo.m3u8
 
-#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://can-live.com/pictures/adn_tv_1780314204.png",ADN TV Plus FR
-https://d3b73b34o7cvkq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gz2sgqzp076kf/adn.m3u8
-
-#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://can-live.com/pictures/cartoon-cartoons_1795478416.jpg",Cartoon Clasic
-https://rpn.bozztv.com/gusa/gusa-cartoonclassics/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://can-live.com/pictures/cartoon-cartoons_1795478416.jpg",Cartoon Cartoons
-https://cartooncartoons.thatsoretro.com/hls/stream.m3u8
-
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/RUuoMlL.png",Canal LMS HD
 https://183.giatvcdn.com/ssh101/ssh101/canallms/playlist.m3u8
 
@@ -117,6 +108,9 @@ https://cdnlive.klicgo.net/esportsmax/live/playlist_dvr.m3u8
 
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://www.chiletvapp.com/panel/uploads/mobile_6af63ca656f12.png",ENT Classic HD
 https://cdn.40mediagroup.com/live/c7eds/ENT_Classics/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://gia.tv/streams/pptv/208429.png?1798578704",LA VOZ DE JESUS HD
+https://183.giatvcdn.com/giatvplayout7/giatv-208429/playlist.m3u8
 
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.ibb.co/wYbrT2X/Logo-Extrema-TV-Kids.png",Xtrema Kids
 https://627bb251f23c7.streamlock.net:444/ExtremaKids/ExtremaKids/playlist.m3u8
@@ -145,12 +139,16 @@ https://kali.vdopanel.com:3957/stream/play.m3u8
 
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/k8hx0C6.png",Magic Kids OK
 https://kali.vdopanel.com:3365/stream/play.m3u8
+# https://kali.vdopanel.com:3053/stream/play.m3u8 
 
+# https://magickids.site/
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/k8hx0C6.png",Magic Kids
 https://kiiroilabs.ddns.net/magickids/stream/stream.m3u8
 
-#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/aSJxuYm.png",Magic Kids Ar
+# https://gia.tv/watchssh101.php?psid=1203
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/aSJxuYm.png",Magic Kids Plus (ar)
 https://183.giatvcdn.com/giatv/giatv-magicplus/magicplus/playlist.m3u8
+# https://183.giatvcdn.com/giatv/giatv-magicplus/magicplus/chunks.m3u8
 
 # https://retromagico.wixsite.com/inicio
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/qFndbzN.png",Retro Mágico
@@ -233,6 +231,19 @@ https://srt01.logicahost.com.br/senal3/index.m3u8
 # https://video06.logicahost.com.br/aretroplustv03/aretroplustv03/playlist.m3u8
 # https://video06.logicahost.com.br/aretroplustv03/aretroplustv03/main_stream.m3u8
 
+# =====
+
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://can-live.com/pictures/adn_tv_1780314204.png",ADN TV Plus FR
+https://d3b73b34o7cvkq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gz2sgqzp076kf/adn.m3u8
+
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://can-live.com/pictures/cartoon-cartoons_1795478416.jpg",Cartoon Clasic
+https://rpn.bozztv.com/gusa/gusa-cartoonclassics/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://can-live.com/pictures/cartoon-cartoons_1795478416.jpg",Cartoon Cartoons
+https://cartooncartoons.thatsoretro.com/hls/stream.m3u8
+
+# =====
+
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://ssh101.com/img/simptestnews.jpg",Los Simpsons 24/7
 https://183.giatvcdn.com/ssh101/ssh101/simptestnews/playlist.m3u8
 
@@ -246,6 +257,9 @@ https://183.giatvcdn.com/giatv/giatv-dball/dball/playlist.m3u8
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://ssh101.com/img/dbsuperlat.jpg",Dragon Ball Super Latino 24/7
 https://183.giatvcdn.com/ssh101/ssh101/dbsuperlat/playlist.m3u8
 
+#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://gia.tv/streams/pptv/212089.jpg?1798585084",Death Note y Elfen Lied 24/7
+https://183.giatvcdn.com/giatvplayout7/giatv-212089/tracks-v1a1/mono.ts.m3u8
+
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://gia.tv/streams/pptv/210703.jpg",X Men - 24/7
 https://183.giatvcdn.com/giatvplayout7/giatv-210703/playlist.m3u8
 
@@ -258,17 +272,13 @@ https://hls.chiletvapp.com/elchavo/stream.m3u8
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.postimg.cc/BvZhr5pW/cla.jpg",Clásicos Animados 24/7
 https://183.giatvcdn.com/giatvplayout7/giatv-209599/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://i.imgur.com/OAdWgww.png",La Pantera Rosa 24/7
-https://linear-1069.frequency.stream/mt/plex/1069/hls/master/playlist.m3u8
-
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://imgur.com/AMOcgQg.jpg",Los Pitufos TV 24/7
 https://imps-smrfs.otteravision.com/imps/smrfs/smrfs.m3u8
 
-#EXTINF:-1 group-title="Retro Toons" tvg-logo="https://gia.tv/streams/pptv/210932.jpg?1796249237",Cinderella Boy 24/7
-https://183.giatvcdn.com/giatvplayout7/giatv-210932/playlist.m3u8
-
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://gia.tv/streams/pptv/210858.png?1795043759",Cuentos de la Cripta 24/7
 https://183.giatvcdn.com/giatvplayout7/giatv-210858/playlist.m3u8
+
+# =====
 
 #EXTINF:-1 group-title="Retro Toons" tvg-logo="https://cdn.m3u.cl/logo/1266_EnerGeek_Radio.png",EnerGeek Radio
 https://cl-2.backend.energeek.cl/bkp/egradioweb/index.m3u8?token=D3m0M3UCLWeb
